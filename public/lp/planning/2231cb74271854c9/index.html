@@ -80,7 +80,7 @@ details[open] summary .chev{transform:rotate(90deg);}
 .ids{margin:14px 24px 0;background:var(--ink);color:#fff;border-radius:8px;padding:14px 18px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:14px;}
 .ids b{color:rgba(255,255,255,.6);font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;}
 .ids code{font-family:inherit;font-weight:700;user-select:all;}
-.vmq{margin:14px 24px 0;border-left:3px solid var(--red);padding:10px 14px;background:#fff;}
+.vmq{margin:14px 24px 0;padding:10px 14px;background:#fff;}
 .vmq .from{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:2px;}
 .vmq p{margin:0 0 8px;font-weight:600;color:var(--ink);}
 .empty{margin:14px 24px 0;color:var(--muted);font-size:14px;}
@@ -125,13 +125,13 @@ details[open] summary .chev{transform:rotate(90deg);}
 </div>
 
 <nav class="toc" aria-label="Sections">
-<a href="#s1">1. The year ahead</a><a href="#s2">2. Sort the brands</a><a href="#s3">3. Brand by brand</a><a href="#s4">4. Information and access</a><a href="#s5">5. Questions from Via Media</a>
+<a href="#s1">1. The year ahead</a><a href="#s2">2. Sort the brands</a><a href="#s3">3. Brand by brand</a><a href="#s4">4. Information and access</a><a href="#s5">5. Additional scoping questions</a>
 </nav>
 
 <h2 class="sec" id="s1">1. The year ahead</h2>
 <p class="lead">The overall picture, before we go brand by brand.</p>
-<div class="q"><label for="f-big.goal">What would make 2027 a good year for NTAW NZ marketing?</label><p class="hint">Think about what your managing director would point to in December 2027: sales, new customers, a stronger Carter&rsquo;s brand, less wasted spend, or something else.</p><textarea id="f-big.goal" data-k="big.goal"></textarea></div>
-<div class="q"><label for="f-big.md">What will the managing director need to see before approving the 2027 budget?</label><p class="hint">For example: a plan by brand, a return on last year&rsquo;s spend, a comparison with competitors, or a staged approach.</p><textarea id="f-big.md" data-k="big.md"></textarea></div>
+<div class="q"><label for="f-big.goal">What would make 2027 a good year for NTAW NZ marketing?</label><p class="hint">Think about what whoever signs off your budget would point to in December 2027: sales, new customers, a stronger Carter&rsquo;s brand, less wasted spend, or something else.</p><textarea id="f-big.goal" data-k="big.goal"></textarea></div>
+<div class="q"><label for="f-big.md">Who signs off your 2027 marketing budget, and what will they need to see before approving it?</label><p class="hint">Their name and role first. Then what they&rsquo;ll want to see: for example, a plan by brand, a return on last year&rsquo;s spend, a comparison with competitors, or a staged approach.</p><textarea id="f-big.md" data-k="big.md"></textarea></div>
 <div class="q"><span class="qlabel">Your top three priorities for the next 12 months</span>
 <div class="three"><input type="text" data-k="big.p1" aria-label="Priority 1" placeholder="1."><input type="text" data-k="big.p2" aria-label="Priority 2" placeholder="2."><input type="text" data-k="big.p3" aria-label="Priority 3" placeholder="3."></div></div>
 <div class="row" style="margin:18px 24px 0;">
@@ -163,12 +163,12 @@ details[open] summary .chev{transform:rotate(90deg);}
 </div>
 <div id="reqs"></div>
 
-<h2 class="sec" id="s5">5. Questions from Via Media</h2>
-<p class="lead">We&rsquo;ll add questions here as we work through what you send. Answer in the box under each one.</p>
+<h2 class="sec" id="s5">5. Additional scoping questions</h2>
+<p class="lead">We&rsquo;ll add questions here as your answers come in. Answer in the box under each one.</p>
 <div id="vmqs"><p class="empty">Loading questions&hellip;</p></div>
 <div class="q" style="margin-top:28px;"><label for="f-notes">Anything else we should know</label><textarea id="f-notes" data-k="notes"></textarea></div>
 
-<p class="foot">Prepared by Via Media for NTAW Holdings NZ. Everything you enter is saved to Via Media&rsquo;s Google Workspace and used only for this planning work. Questions: Simon Holloway, simon.holloway@viamedia.co.nz.</p>
+<p class="foot">Prepared by Via Media for NTAW Holdings NZ. Everything you enter is saved to Via Media&rsquo;s Google Workspace, used only for this planning work, and treated in full confidence.</p>
 </div>
 
 <script>
@@ -185,7 +185,7 @@ var BRANDS=[
  {id:"tyres4u",name:"Tyres4U",type:"Wholesale",
   known:["Covers truck, bus, industrial, ATV, light commercial, and agricultural tyres.","Brands include GT Radial, Falken, Giti, Double Coin, Nexen, and Pirelli Commercial.","Digital Influence in Christchurch runs Google Ads for Tyres4U.","Online: tyres4u.co.nz."]},
  {id:"tdnz",name:"Tyre Distributors NZ",type:"Goodyear off-the-road · B2B",
-  known:["The NTAW group website lists Tyre Distributors NZ as the exclusive New Zealand distributor of Goodyear off-the-road tyres, selling to end users and resellers.","We didn’t discuss it in the meeting. Tell us whether it’s part of what you look after.","Online: tyredistributors.co.nz."]},
+  known:["The NTAW group website lists Tyre Distributors NZ as the exclusive New Zealand distributor of Goodyear off-the-road tyres, selling to end users and resellers.","We haven’t captured any information on this yet. Please confirm whether it’s part of what you look after.","Online: tyredistributors.co.nz."]},
  {id:"cooper",name:"Cooper",type:"Tyre brand · through ETD",
   known:["4x4, SUV, and passenger tyres, sold through independent retailers.","Cooper is going through an international rebrand.","Google Ads are running, managed by Legend Has It.","Online: coopertires.co.nz and a Cooper Meta page."]},
  {id:"mickey",name:"Mickey Thompson",type:"Tyre brand · through ETD",
@@ -207,7 +207,7 @@ var BRANDS=[
 var REQS=[
  {id:"sales",t:"Sales by brand and division",w:"Finance",d:["Monthly sales for the last 24 months, NZ only, split by brand or division.","Value is enough. Add units if they’re easy to include.","A straight export from your system is ideal."]},
  {id:"region",t:"Sales by store and region",w:"Finance",d:["Carter’s: sales by store for the last 12 months, with licensee stores marked.","Wholesale: sales by region, and by trade account size if available."]},
- {id:"spend",t:"Marketing spend",w:"Finance",d:["Every marketing cost for the last 12 to 24 months: supplier, brand, channel, amount, and month.","Include agency fees, media, print, sponsorship, events, promotional stock, and any co-op funding received from suppliers."]},
+ {id:"spend",t:"Marketing spend",w:"Finance",d:["Marketing spend for the last 12 to 24 months that you have access to. Supplier, brand, channel, amount, and month, where you have them.","This can include agency fees, media, print, sponsorship, events, promotional stock, and any co-op funding received from suppliers."]},
  {id:"agencies",t:"Agency arrangements",w:"Marketing",d:["For each agency: which brands, what they run, monthly cost, contract or notice terms, and the latest report they sent you."]},
  {id:"lists",t:"Customer and trade lists",w:"Marketing or finance",d:["The size of each list only for now, not the data: email subscribers, fleet accounts, trade or dealer accounts, and any CRM or booking system."]},
  {id:"docs",t:"Plans, guidelines, and research",w:"Marketing",d:["Any previous marketing or brand plans, brand guidelines, supplier marketing rules, customer research, and your mystery shopping brief."]},
@@ -384,7 +384,7 @@ function renderQuestions(){
  if(!qs.length){host.appendChild(el("p",{class:"empty"},"No questions yet."));return;}
  qs.forEach(function(k){
   var q=store[k]||{};var id=k.slice(2);
-  var box=el("div",{class:"vmq"});box.appendChild(el("div",{class:"from"},(q.from||"Via Media")+(q.date?" · "+q.date:"")));
+  var box=el("div",{class:"vmq"});
   box.appendChild(el("p",null,q.q||""));
   var t=el("textarea",{"data-k":"a:"+id,"aria-label":"Answer"});t.value=store["a:"+id]||"";box.appendChild(t);
   host.appendChild(box);bind(t);grow(t);
