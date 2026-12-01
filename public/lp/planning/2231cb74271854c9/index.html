@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>NTAW Holdings NZ — 2027 marketing planning</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+:root{--ink:#111110;--ink2:#2a2a28;--cream:#f4f3f0;--stone:#e2e0dc;--muted:#6b6a67;--white:#fff;--red:#d4001a;--ok:#2e7d4f;color-scheme:light;}
+*{box-sizing:border-box;}
+body{background:var(--stone);color:var(--ink2);font-family:'Montserrat',Arial,Helvetica,sans-serif;margin:0;padding:24px 16px 64px;-webkit-font-smoothing:antialiased;font-size:15px;line-height:1.55;}
+.sheet{max-width:1100px;margin:0 auto;background:var(--white);box-shadow:0 1px 3px rgba(0,0,0,.12),0 12px 32px rgba(0,0,0,.10);padding-bottom:28px;}
+.band{background:var(--ink);color:var(--white);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;flex-wrap:wrap;position:sticky;top:0;z-index:10;}
+.band svg{height:22px;width:auto;display:block;}
+.band .tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55);}
+.status{font-size:11px;letter-spacing:.06em;color:rgba(255,255,255,.8);white-space:nowrap;}
+.status.err{color:#ff8a8a;}
+.titleblock{padding:26px 24px 0;display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;}
+.titleblock h1{margin:0;font-size:26px;line-height:1.15;text-transform:uppercase;font-weight:800;color:var(--ink);}
+.titleblock .strap{margin:6px 0 0;font-weight:700;font-size:16px;color:var(--ink2);}
+.whois{background:var(--cream);border:1px solid var(--stone);border-radius:6px;padding:12px 14px;min-width:260px;}
+.whois label{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:6px;}
+.intro{margin:20px 24px 0;display:grid;grid-template-columns:1fr 1fr;gap:16px 28px;}
+.intro p{margin:0 0 10px;}
+.intro b{color:var(--ink);}
+.steps{margin:0;padding-left:20px;}
+.steps li{margin-bottom:6px;}
+nav.toc{margin:20px 24px 0;display:flex;flex-wrap:wrap;gap:8px;}
+nav.toc a{font-size:12px;font-weight:600;color:var(--ink);text-decoration:none;border:1px solid var(--stone);border-radius:999px;padding:6px 12px;background:var(--white);}
+nav.toc a:hover{border-color:var(--ink);}
+h2.sec{margin:36px 24px 0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;padding-bottom:6px;border-bottom:1px solid var(--stone);scroll-margin-top:64px;}
+.lead{margin:12px 24px 0;max-width:820px;}
+.q{margin:18px 24px 0;}
+.q > label,.q .qlabel{display:block;font-weight:700;color:var(--ink);margin-bottom:4px;}
+.q .hint{font-size:13px;color:var(--muted);margin:0 0 8px;}
+textarea,input[type=text],select{width:100%;font:inherit;font-size:15px;color:var(--ink);background:var(--white);border:1px solid #cfcdc8;border-radius:6px;padding:10px 12px;}
+textarea{min-height:76px;resize:vertical;line-height:1.5;}
+textarea:focus,input[type=text]:focus,select:focus{outline:2px solid var(--ink);outline-offset:1px;border-color:var(--ink);}
+select{appearance:auto;max-width:320px;}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 18px;}
+.row .q{margin:0;}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+table.sort{width:calc(100% - 48px);margin:14px 24px 0;border-collapse:collapse;font-size:14px;}
+table.sort th{text-align:left;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700;padding:8px 8px;border-bottom:1.5px solid var(--ink);}
+table.sort td{padding:8px;border-bottom:1px solid var(--stone);vertical-align:top;}
+table.sort td:first-child{font-weight:700;color:var(--ink);width:30%;}
+table.sort select{max-width:none;}
+details.brand{margin:14px 24px 0;border:1px solid var(--stone);border-radius:8px;background:var(--white);}
+details.brand[open]{border-color:#bdbab4;}
+details.brand > summary{cursor:pointer;list-style:none;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--cream);border-radius:8px;}
+details.brand[open] > summary{border-radius:8px 8px 0 0;border-bottom:1px solid var(--stone);}
+details.brand > summary::-webkit-details-marker{display:none;}
+summary .bn{font-weight:800;color:var(--ink);font-size:16px;}
+summary .bt{font-size:12px;color:var(--muted);font-weight:600;}
+summary .cnt{font-size:12px;color:var(--muted);white-space:nowrap;}
+summary .chev{font-size:14px;color:var(--muted);transition:transform .15s;}
+details[open] summary .chev{transform:rotate(90deg);}
+.bbody{padding:4px 0 18px;}
+.bbody .q{margin:16px 18px 0;}
+.known{margin:14px 18px 0;background:var(--cream);border-left:3px solid var(--ink);padding:12px 14px;border-radius:0 6px 6px 0;font-size:14px;}
+.known .klabel{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:4px;}
+.known p{margin:0 0 6px;}
+.known ul{margin:4px 0 0;padding-left:18px;}
+.sub{margin:22px 18px 0;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;border-bottom:1px solid var(--stone);padding-bottom:4px;}
+.req{margin:14px 24px 0;border:1px solid var(--stone);border-radius:8px;padding:14px 18px 16px;}
+.req h3{margin:0 0 4px;font-size:15px;color:var(--ink);}
+.req .what{margin:0 0 10px;font-size:14px;}
+.req .what ul{margin:4px 0 0;padding-left:18px;}
+.req .meta{display:grid;grid-template-columns:1fr 200px;gap:10px 14px;}
+.req .meta label{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:4px;}
+.req .notes{margin-top:10px;}
+.up{margin-top:10px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;}
+.up input[type=file]{font-size:13px;}
+.files{margin:6px 0 0;padding:0;list-style:none;font-size:13px;}
+.files li{padding:3px 0;color:var(--ink2);}
+.files li::before{content:"✓ ";color:var(--ok);font-weight:700;}
+.upmsg{font-size:13px;color:var(--muted);}
+.ids{margin:14px 24px 0;background:var(--ink);color:#fff;border-radius:8px;padding:14px 18px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:14px;}
+.ids b{color:rgba(255,255,255,.6);font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;}
+.ids code{font-family:inherit;font-weight:700;user-select:all;}
+.vmq{margin:14px 24px 0;border-left:3px solid var(--red);padding:10px 14px;background:#fff;}
+.vmq .from{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:2px;}
+.vmq p{margin:0 0 8px;font-weight:600;color:var(--ink);}
+.empty{margin:14px 24px 0;color:var(--muted);font-size:14px;}
+.foot{margin:36px 24px 0;padding-top:14px;border-top:1px solid var(--stone);font-size:13px;color:var(--muted);}
+.saving-flag{font-size:12px;color:var(--muted);margin-left:6px;}
+@media (max-width:760px){.intro,.req .meta{grid-template-columns:1fr;}.three{grid-template-columns:1fr;}table.sort td:first-child{width:auto;}}
+@media print{.band{position:static;}body{background:#fff;padding:0;}.sheet{box-shadow:none;}details.brand{break-inside:avoid;}}
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="band">
+<svg viewBox="0 0 1326 432" aria-label="Via Media" role="img"><path d="M235,0c111.664,10.915,197.86,102.283,198.111,215.515.251,113.616-86.089,205.547-198.111,216.485h-36C93.719,421.662,9.794,339.837,1.412,232.168c-.819-10.521-.817-21.823,0-32.324C9.797,92.111,93.712,10.391,199,0h36Z" fill="#ffffff"/><path d="M1326,269.118v17.835c-7.93,3.41-16.787,4.077-25.378,1.376-8.358-2.629-12.629-9.363-12.967-18.814-7.294,22.822-35.432,25.527-53.286,16.214-9.909-5.169-14.838-14.626-14.72-25.739.217-20.406,15.561-27.725,33.583-30.722l33.364-5.548c.352-5.647.16-11.721-2.932-16.272-3.688-5.425-10.564-6.2-16.652-5.828-8.9.544-14.859,6.78-14.52,16.138l-27.583-.125c-.002-14.517,7.24-26.232,19.561-32.412,16.426-8.239,36.154-8.217,52.479.803,10.214,5.644,17.131,16.93,17.229,28.81l.443,53.789,11.378.494ZM1284.055,256.048c1.842-4.622,2.455-9.007,2.477-13.96l-27.615,4.783c-4.805.832-9.177,4.464-10.155,8.373-1.147,4.585-.715,10.73,3.837,13.09,12.054,6.249,26.527.078,31.456-12.287Z" fill="#ffffff"/><path d="M919.126,288.282l-.307-101.609-40.391,100.988c-3.756.668-7.173.674-11.686.294l-40.749-99.924-.53,100.204-27.984-.024-.011-144.12,37.975-.137,37.198,94.533,36.861-94.410,37.517-.099-.052,144.26-27.841.044Z" fill="#ffffff"/><path d="M1128.216,286.543c-21.168,11.032-46.094,1.182-55.379-20.536-7.979-18.663-8.691-40.283-1.191-59.060,8.288-20.75,29.334-31.654,50.464-26.216,10.01,2.576,15.324,9.337,20.216,18.962l.246-55.724,27.963.15-.02,143.841-20.946-.023-5.081-21.93c-4.344,7.852-7.626,16.03-16.272,20.536ZM1140.546,217.789c-3.88-9.96-12.646-15.813-22.947-15.193-9.784.589-17.833,7.013-20.732,17.265-3.388,11.979-2.913,25.118,3.051,36.349,4.157,7.827,12.822,11.336,21.307,10.578,21.945-1.959,26.058-31.703,19.32-49Z" fill="#ffffff"/><polygon points="587.633 143.91 617.78 143.865 567.948 287.932 535.647 288.018 485.222 144.096 515.956 144.012 551.716 249.564 587.633 143.91" fill="#ffffff"/><path d="M675.041,286.35c-10.962-4.919-16.147-14.951-16.079-26.357.117-19.728,15.055-27.585,32.392-30.488l34.683-5.808c.207-5.219-.016-10.918-2.424-15.322-3.114-5.697-9.643-6.852-15.568-6.876-9.642-.039-16.572,6.301-16.308,16.264l-27.434-.06c-.349-14.074,7.235-26.401,19.65-32.607,13.444-6.721,28.04-7.388,42.493-3.388,15.743,4.357,27.139,17.493,27.247,34.423l.335,52.517,10.983.228-.035,18.199c-8.609,3.686-17.907,3.923-26.602.651-7.267-2.734-10.342-8.815-11.64-17.282-7.685,21.345-33.531,24.39-51.694,15.906ZM692.557,268.679c12.223,5.583,25.782-.491,30.694-12.281,1.935-4.645,2.542-9.063,2.641-14.301l-27.205,4.64c-4.878.832-9.483,4.534-10.466,8.11-1.419,5.156-.819,11.478,4.337,13.832Z" fill="#ffffff"/><path d="M994.878,264.197c9.85,6.639,28.964,4.741,33.494-9.712l26.921.089c-5.668,32.208-41.174,42.216-67.578,32.595-32.416-11.811-39.377-53.531-25.874-81.476s52.964-34.264,76.909-16.383c15.923,11.891,20.651,33.174,19.349,52.917l-73.914.067c.572,8.417,3.466,17.032,10.692,21.903ZM984.734,224.242l44.628-.023c-.167-7.385-2.671-14.601-8.703-18.925-7.99-5.729-19.949-5.462-27.591.786-5.521,4.513-8.199,11.526-8.333,18.162Z" fill="#ffffff"/><polygon points="650.243 287.913 622.225 287.951 622.267 181.753 650.229 181.827 650.243 287.913" fill="#ffffff"/><polygon points="1210.783 287.849 1182.999 288.043 1182.999 181.82 1210.729 181.752 1210.783 287.849" fill="#ffffff"/><path d="M1196.508,168.821c-9.248-.171-15.164-6.208-15.253-14.809-.096-9.236,6.587-15.157,15.758-15.093,8.999.063,15.439,5.973,15.459,14.897.02,8.851-6.329,15.183-15.963,15.005Z" fill="#ffffff"/><path d="M647.81,164.282c-6.207,6.287-17.22,6.02-23.156.101-5.428-5.413-5.463-15.42-.143-20.877,6.01-6.165,17.001-6.198,23.184-.194,5.412,5.255,5.763,15.25.116,20.970Z" fill="#ffffff"/><polygon points="198.648 144.07 126.918 287.566 55.125 144.01 198.648 144.07" fill="#111110"/><polygon points="378.865 287.965 235.29 288.01 306.904 144.521 378.865 287.965" fill="#111110"/><polygon points="235.02 287.661 199.004 288.049 198.987 144.306 234.984 144.262 235.02 287.661" fill="#111110"/></svg>
+<div class="tag">Marketing planning &middot; prepared for NTAW Holdings NZ</div>
+<div class="status" id="status" aria-live="polite">Loading&hellip;</div>
+</div>
+
+<div class="titleblock">
+<div>
+<h1>NTAW Holdings NZ<br>2027 marketing planning</h1>
+<p class="strap">Outcomes first, then everything that sits behind them</p>
+</div>
+<div class="whois">
+<label for="whoami">Your name</label>
+<input type="text" id="whoami" placeholder="So we know who added what" autocomplete="name">
+</div>
+</div>
+
+<div class="intro">
+<div>
+<p><b>How this works.</b> For each brand, start with the result you want by the end of 2027. The questions underneath then work back from that result: where the brand is now, what stands in the way, and what we need to see to plan it properly.</p>
+<p>What you tell us here becomes the brief for the audit. The audit becomes the evidence behind your 2027 plan and budget.</p>
+</div>
+<div>
+<ol class="steps">
+<li>Everything saves as you type. Come back to this page as often as you like.</li>
+<li>Skip anything you don&rsquo;t know yet. Rough figures and short notes are fine.</li>
+<li>Share this link with your team. Section 4 is for the people who hold the numbers and the logins.</li>
+<li>We&rsquo;ll add questions to section 5 as we work through what you send.</li>
+</ol>
+</div>
+</div>
+
+<nav class="toc" aria-label="Sections">
+<a href="#s1">1. The year ahead</a><a href="#s2">2. Sort the brands</a><a href="#s3">3. Brand by brand</a><a href="#s4">4. Information and access</a><a href="#s5">5. Questions from Via Media</a>
+</nav>
+
+<h2 class="sec" id="s1">1. The year ahead</h2>
+<p class="lead">The overall picture, before we go brand by brand.</p>
+<div class="q"><label for="f-big.goal">What would make 2027 a good year for NTAW NZ marketing?</label><p class="hint">Think about what your managing director would point to in December 2027: sales, new customers, a stronger Carter&rsquo;s brand, less wasted spend, or something else.</p><textarea id="f-big.goal" data-k="big.goal"></textarea></div>
+<div class="q"><label for="f-big.md">What will the managing director need to see before approving the 2027 budget?</label><p class="hint">For example: a plan by brand, a return on last year&rsquo;s spend, a comparison with competitors, or a staged approach.</p><textarea id="f-big.md" data-k="big.md"></textarea></div>
+<div class="q"><span class="qlabel">Your top three priorities for the next 12 months</span>
+<div class="three"><input type="text" data-k="big.p1" aria-label="Priority 1" placeholder="1."><input type="text" data-k="big.p2" aria-label="Priority 2" placeholder="2."><input type="text" data-k="big.p3" aria-label="Priority 3" placeholder="3."></div></div>
+<div class="row" style="margin:18px 24px 0;">
+<div class="q"><label for="f-big.budget">2027 marketing budget, if known</label><input type="text" id="f-big.budget" data-k="big.budget" placeholder="A figure or a range"></div>
+<div class="q"><label for="f-big.dir">Compared with 2026, the budget is likely to</label><select id="f-big.dir" data-k="big.dir"><option value="">Choose</option><option>Increase</option><option>Stay about the same</option><option>Reduce</option><option>Not set yet</option></select></div>
+<div class="q"><label for="f-big.when">When does the 2027 plan need to be signed off?</label><input type="text" id="f-big.when" data-k="big.when" placeholder="Month or date"></div>
+</div>
+<div class="q"><label for="f-big.committed">What is already committed for 2027?</label><p class="hint">Sponsorships, print schedules, agency contracts, supplier co-op agreements, events. Note renewal or notice dates where you know them.</p><textarea id="f-big.committed" data-k="big.committed"></textarea></div>
+<div class="q"><label for="f-big.lastyear">Looking back at the last 12 months, which spend do you trust, and which are you unsure of?</label><p class="hint">Your instinct is enough here. The audit will test it against the numbers.</p><textarea id="f-big.lastyear" data-k="big.lastyear"></textarea></div>
+<div class="q"><label for="f-big.cx">What do you want customers to experience from first search to after the sale?</label><p class="hint">You mentioned the follow-up from Tony&rsquo;s Tyres as the level you want, without the bombardment. What would good look like for Carter&rsquo;s customers, and for your trade customers?</p><textarea id="f-big.cx" data-k="big.cx"></textarea></div>
+
+<h2 class="sec" id="s2">2. Sort the brands</h2>
+<p class="lead">Not every brand needs a full plan. Tell us where each one sits, and we&rsquo;ll put the most work into the brands you want to build. Add any brand we&rsquo;ve missed in section 3.</p>
+<table class="sort" id="sortTable">
+<thead><tr><th>Brand or division</th><th>Where it sits for 2027</th><th>Notes</th></tr></thead>
+<tbody></tbody>
+</table>
+
+<h2 class="sec" id="s3">3. Brand by brand</h2>
+<p class="lead">Each brand opens with what we understand so far, from your meeting with Mike on 5 November and the public websites. Correct anything that&rsquo;s wrong, then set the outcome and work back from it.</p>
+<div id="brands"></div>
+
+<h2 class="sec" id="s4">4. Information and access</h2>
+<p class="lead">This section is for the people who hold the numbers and the logins. Put a name against each item, attach files where you have them, and update the status as you go. Exports straight from your systems are better than tidied summaries.</p>
+<div class="ids">
+<b>Google access</b><code>simon.holloway@viamedia.co.nz</code>
+<b>Meta partner ID</b><code>1283030098398411</code>
+<b>Business name</b><span>Via Media Limited</span>
+</div>
+<div id="reqs"></div>
+
+<h2 class="sec" id="s5">5. Questions from Via Media</h2>
+<p class="lead">We&rsquo;ll add questions here as we work through what you send. Answer in the box under each one.</p>
+<div id="vmqs"><p class="empty">Loading questions&hellip;</p></div>
+<div class="q" style="margin-top:28px;"><label for="f-notes">Anything else we should know</label><textarea id="f-notes" data-k="notes"></textarea></div>
+
+<p class="foot">Prepared by Via Media for NTAW Holdings NZ. Everything you enter is saved to Via Media&rsquo;s Google Workspace and used only for this planning work. Questions: Simon Holloway, simon.holloway@viamedia.co.nz.</p>
+</div>
+
+<script>
+(function(){
+"use strict";
+var HOOK="https://hook.us1.make.com/fsy9qm1merg4pdt1nrxpp6sb25y54x4k";
+var MAX_UPLOAD=4.5*1024*1024;
+
+var BRANDS=[
+ {id:"carters",name:"Carter’s Tyre Service",type:"Retail and fleet · includes Tyres on the Go",
+  known:["Sells passenger, 4x4 and SUV tyres and services to drivers, plus fleet, truck and bus, off-the-road, and retreads. The website lists 45 stores; you mentioned about 44 branches, around 12 of them licensees.","Tyres on the Go is the mobile fitting service.","You want to build Carter’s as a direct-to-consumer retail brand, with a new website.","Google Ads are running. We understand an agency is involved but haven’t confirmed which one.","Online: carterstyres.co.nz and facebook.com/carterstyres."]},
+ {id:"etd",name:"Exclusive Tyre Distributors",type:"Wholesale",
+  known:["Importer and wholesaler selling to independent tyre retailers rather than to drivers.","Distributes Cooper, Mickey Thompson, Sailun, and Dunlop, plus wheel brands.","Tailgunner runs dealer-focused Google Ads for ETD.","Online: exclusivetyres.co.nz."]},
+ {id:"tyres4u",name:"Tyres4U",type:"Wholesale",
+  known:["Covers truck, bus, industrial, ATV, light commercial, and agricultural tyres.","Brands include GT Radial, Falken, Giti, Double Coin, Nexen, and Pirelli Commercial.","Digital Influence in Christchurch runs Google Ads for Tyres4U.","Online: tyres4u.co.nz."]},
+ {id:"tdnz",name:"Tyre Distributors NZ",type:"Goodyear off-the-road · B2B",
+  known:["The NTAW group website lists Tyre Distributors NZ as the exclusive New Zealand distributor of Goodyear off-the-road tyres, selling to end users and resellers.","We didn’t discuss it in the meeting. Tell us whether it’s part of what you look after.","Online: tyredistributors.co.nz."]},
+ {id:"cooper",name:"Cooper",type:"Tyre brand · through ETD",
+  known:["4x4, SUV, and passenger tyres, sold through independent retailers.","Cooper is going through an international rebrand.","Google Ads are running, managed by Legend Has It.","Online: coopertires.co.nz and a Cooper Meta page."]},
+ {id:"mickey",name:"Mickey Thompson",type:"Tyre brand · through ETD",
+  known:["Performance and off-road 4x4 tyres, sold through independent retailers.","Google Ads are running, managed by Legend Has It.","Online: a Mickey Thompson Meta page."]},
+ {id:"dunlop",name:"Dunlop",type:"Tyre brand · through ETD",
+  known:["No Google Ads running at the time of the meeting. Legend Has It was preparing a proposal.","Online: dunloptyres.nz, plus two Meta pages: Dunlop NZ and Dunlop Motorsport NZ."]},
+ {id:"sailun",name:"Sailun",type:"Tyre brand · through ETD",
+  known:["Sold through independent retailers.","Online: sailun.co.nz and a Sailun Meta page."]},
+ {id:"falken",name:"Falken",type:"Tyre brand · through Tyres4U",
+  known:["No Google Ads running at the time of the meeting.","Online: falkentyres.co.nz."]},
+ {id:"gtradial",name:"GT Radial",type:"Tyre brand · through Tyres4U",
+  known:["No Google Ads running at the time of the meeting.","Online: gtradial.co.nz, and a GT Radial Meta page your team can’t currently access."]},
+ {id:"giti",name:"Giti",type:"Tyre brand · through Tyres4U",
+  known:["Online: a Giti Meta page."]},
+ {id:"other",name:"Other brands",type:"Anything not listed above",
+  known:["Use this for any other brand you look after, for example Double Coin, Nexen, Pirelli Commercial, the wheel brands, or Dynamic Wheel Co. Tell us which ones matter for 2027."]}
+];
+
+var REQS=[
+ {id:"sales",t:"Sales by brand and division",w:"Finance",d:["Monthly sales for the last 24 months, NZ only, split by brand or division.","Value is enough. Add units if they’re easy to include.","A straight export from your system is ideal."]},
+ {id:"region",t:"Sales by store and region",w:"Finance",d:["Carter’s: sales by store for the last 12 months, with licensee stores marked.","Wholesale: sales by region, and by trade account size if available."]},
+ {id:"spend",t:"Marketing spend",w:"Finance",d:["Every marketing cost for the last 12 to 24 months: supplier, brand, channel, amount, and month.","Include agency fees, media, print, sponsorship, events, promotional stock, and any co-op funding received from suppliers."]},
+ {id:"agencies",t:"Agency arrangements",w:"Marketing",d:["For each agency: which brands, what they run, monthly cost, contract or notice terms, and the latest report they sent you."]},
+ {id:"lists",t:"Customer and trade lists",w:"Marketing or finance",d:["The size of each list only for now, not the data: email subscribers, fleet accounts, trade or dealer accounts, and any CRM or booking system."]},
+ {id:"docs",t:"Plans, guidelines, and research",w:"Marketing",d:["Any previous marketing or brand plans, brand guidelines, supplier marketing rules, customer research, and your mystery shopping brief."]},
+ {id:"ga4",t:"Google Analytics",w:"Marketing assistant",d:["Viewer access to the GA4 property for each website, added for simon.holloway@viamedia.co.nz.","GA4: Admin → Property access management → + → Add users."]},
+ {id:"gads",t:"Google Ads",w:"Marketing assistant or agency",d:["Read-only access to every Google Ads account, including those run by your agencies, for simon.holloway@viamedia.co.nz.","Google Ads: Admin → Access and security → +. Read-only means nothing can be changed by us."]},
+ {id:"gsc",t:"Google Search Console",w:"Marketing assistant",d:["Access for each website, for simon.holloway@viamedia.co.nz. Restricted is fine.","Search Console: Settings → Users and permissions → Add user."]},
+ {id:"gtm",t:"Google Tag Manager",w:"Marketing assistant or web developer",d:["Read access to any Tag Manager containers on your websites, for simon.holloway@viamedia.co.nz. Skip this if nobody uses Tag Manager."]},
+ {id:"meta",t:"Meta (Facebook and Instagram)",w:"Marketing assistant",d:["Partner access for Via Media Limited, partner ID 1283030098398411, to your Pages and ad accounts, with view-only permissions.","Business settings → Partners → Add → Give a partner access to your assets."]},
+ {id:"gbp",t:"Google Business Profiles",w:"Marketing assistant",d:["Access to the Carter’s store listings on Google, for simon.holloway@viamedia.co.nz. If the listings sit in a group account, access to that group is enough."]},
+ {id:"web",t:"Websites and email platform",w:"Marketing assistant",d:["Who hosts and edits each website, and who your email platform is with (Mailchimp or similar).","No logins needed yet. Names and contacts are enough."]}
+];
+
+var store={};var who="";
+function $(s,r){return (r||document).querySelector(s);}
+function el(tag,attrs,text){var e=document.createElement(tag);if(attrs){for(var k in attrs){if(k==="class")e.className=attrs[k];else e.setAttribute(k,attrs[k]);}}if(text!=null)e.textContent=text;return e;}
+function statusSet(t,err){var s=$("#status");s.textContent=t;s.className="status"+(err?" err":"");}
+try{who=localStorage.getItem("ntaw.who")||"";}catch(e){}
+$("#whoami").value=who;
+$("#whoami").addEventListener("input",function(){who=this.value.trim();try{localStorage.setItem("ntaw.who",who);}catch(e){}});
+
+function clean(s){return String(s||"").replace(/["\\\u0000-\u001f]/g," ").trim();}
+
+function post(params){
+ var body=new URLSearchParams(params);
+ return fetch(HOOK,{method:"POST",body:body}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text();});
+}
+
+var timers={},pending=0,failed={};
+function hhmm(){var d=new Date();return d.toLocaleTimeString("en-NZ",{hour:"numeric",minute:"2-digit"});}
+function save(k,v){
+ store[k]=v;pending++;statusSet("Saving…");
+ post({action:"save",key:k,value:JSON.stringify(v),by:clean(who)||"Unnamed"}).then(function(){
+  pending--;delete failed[k];if(!pending)statusSet(Object.keys(failed).length?"Some changes not saved — retrying":"All changes saved "+hhmm());
+ }).catch(function(){
+  pending--;failed[k]=v;statusSet("Not saved — retrying",true);
+  setTimeout(function(){if(failed[k]!==undefined&&store[k]===failed[k])save(k,failed[k]);},8000);
+ });
+}
+function bind(node){
+ var k=node.getAttribute("data-k");if(!k)return;
+ var isSel=node.tagName==="SELECT";
+ var h=function(){clearTimeout(timers[k]);var v=node.value;
+  if(isSel){save(k,v);updateCounts();return;}
+  timers[k]=setTimeout(function(){if(store[k]!==v){save(k,v);updateCounts();}},1100);};
+ node.addEventListener(isSel?"change":"input",h);
+ if(!isSel)node.addEventListener("blur",function(){var v=node.value;if(store[k]!==v&&v!==undefined){clearTimeout(timers[k]);save(k,v);updateCounts();}});
+ if(node.tagName==="TEXTAREA"){node.addEventListener("input",function(){grow(node);});}
+}
+function grow(t){t.style.height="auto";t.style.height=Math.max(76,t.scrollHeight+2)+"px";}
+
+function selectEl(k,opts,label){var s=el("select",{"data-k":k,"aria-label":label||k});s.appendChild(el("option",{value:""},"Choose"));opts.forEach(function(o){s.appendChild(el("option",null,o));});return s;}
+function qBlock(k,label,hint,kind,opts){
+ var d=el("div",{class:"q"});var id="f-"+k;
+ var l=el("label",{for:id},label);d.appendChild(l);
+ if(hint)d.appendChild(el("p",{class:"hint"},hint));
+ var f;
+ if(kind==="select"){f=selectEl(k,opts,label);}
+ else if(kind==="input"){f=el("input",{type:"text","data-k":k});}
+ else{f=el("textarea",{"data-k":k});}
+ f.id=id;d.appendChild(f);return d;
+}
+
+// Section 2 table
+var tb=$("#sortTable tbody");
+BRANDS.forEach(function(b){
+ var tr=el("tr");tr.appendChild(el("td",null,b.name));
+ var td=el("td");td.appendChild(selectEl("sort."+b.id,["Build — a main focus for 2027","Market actively","Maintain — keep things ticking over","Leave as is — keep current arrangements","Not ours to market","Not sure yet"],"Where "+b.name+" sits"));tr.appendChild(td);
+ var td2=el("td");td2.appendChild(el("input",{type:"text","data-k":"sort."+b.id+".note","aria-label":b.name+" notes"}));tr.appendChild(td2);
+ tb.appendChild(tr);
+});
+
+// Section 3 brand cards
+var host=$("#brands");
+BRANDS.forEach(function(b){
+ var p="b."+b.id+".";
+ var det=el("details",{class:"brand",id:"brand-"+b.id});
+ var sum=el("summary");var left=el("div");left.appendChild(el("div",{class:"bn"},b.name));left.appendChild(el("div",{class:"bt"},b.type));
+ var right=el("div",{style:"display:flex;gap:12px;align-items:center;"});var cnt=el("span",{class:"cnt","data-cnt":b.id},"");right.appendChild(cnt);right.appendChild(el("span",{class:"chev","aria-hidden":"true"},"▶"));
+ sum.appendChild(left);sum.appendChild(right);det.appendChild(sum);
+ var body=el("div",{class:"bbody"});
+ var kn=el("div",{class:"known"});kn.appendChild(el("div",{class:"klabel"},"What we understand so far"));var ul=el("ul");b.known.forEach(function(x){ul.appendChild(el("li",null,x));});kn.appendChild(ul);body.appendChild(kn);
+ var r0=el("div",{class:"row",style:"margin:14px 18px 0;"});
+ r0.appendChild(qBlock(p+"right","Is that right?",null,"select",["Yes","Mostly","No — see below"]));
+ body.appendChild(r0);
+ body.appendChild(qBlock(p+"correct","Anything to correct or add?","What it sells, who buys it, where it’s sold, who markets it, and which websites and pages it has.","text"));
+
+ body.appendChild(el("div",{class:"sub"},"The outcome for 2027"));
+ var r1=el("div",{class:"row",style:"margin:14px 18px 0;"});
+ r1.appendChild(qBlock(p+"otype","The main goal",null,"select",["Grow sales","Win new customers","Grow share with existing customers or dealers","Build awareness","Reposition the brand","Launch or relaunch","Protect what we have","Support the trade or dealer network","Other"]));
+ r1.appendChild(qBlock(p+"oprio","Priority",null,"select",["High","Medium","Low"]));
+ body.appendChild(r1);
+ body.appendChild(qBlock(p+"outcome","What does success look like by December 2027?","One or two sentences. If you can put a number on it, do.","text"));
+ body.appendChild(qBlock(p+"measure","How would you know you’d got there?","For example: sales growth, store bookings, enquiries, new trade accounts, or share of a dealer’s range.","input"));
+
+ body.appendChild(el("div",{class:"sub"},"Where it is now"));
+ var r2=el("div",{class:"row",style:"margin:14px 18px 0;"});
+ r2.appendChild(qBlock(p+"size","Size within NTAW NZ",null,"select",["One of the largest","Mid-sized","Small","Not sure"]));
+ r2.appendChild(qBlock(p+"trend","Recent direction",null,"select",["Growing","Steady","Declining","Not sure"]));
+ r2.appendChild(qBlock(p+"channel","Where most sales happen",null,"select",["Our own stores","Licensee stores","Independent retailers","Fleet and commercial contracts","Wholesale to trade","Online","A mix"]));
+ body.appendChild(r2);
+ body.appendChild(qBlock(p+"buyer","Who is the customer you most want more of?","Describe them as plainly as you can: who they are, what they drive or run, and why they’d choose this brand.","text"));
+ body.appendChild(qBlock(p+"gap","What stands between where it is now and that outcome?","Awareness, range, pricing, dealer support, the website, tracking, staff, budget, or something else.","text"));
+
+ body.appendChild(el("div",{class:"sub"},"Marketing today"));
+ var r3=el("div",{class:"row",style:"margin:14px 18px 0;"});
+ r3.appendChild(qBlock(p+"who","Who markets it now?",null,"select",["In-house","An agency","In-house and an agency","The supplier or brand owner","Nobody at the moment"]));
+ r3.appendChild(qBlock(p+"agency","Which agency, if any?",null,"input"));
+ body.appendChild(r3);
+ body.appendChild(qBlock(p+"running","What runs for it now, and what does it cost roughly?","Google Ads, Meta, email, print, sponsorship, events, point of sale. A rough monthly or annual figure is enough.","text"));
+ body.appendChild(qBlock(p+"rules","Rules or limits we should know about","Supplier brand guidelines, co-op funding conditions, approvals, or an agency arrangement you want left as it is.","text"));
+
+ var ud=el("div",{class:"q"});ud.appendChild(el("span",{class:"qlabel"},"Attach anything useful for this brand"));
+ ud.appendChild(el("p",{class:"hint"},"Brand plans, guidelines, agency reports, price lists, research."));
+ ud.appendChild(uploader("brand-"+b.id));body.appendChild(ud);
+ det.appendChild(body);host.appendChild(det);
+});
+
+// Section 4 requests
+var rh=$("#reqs");
+REQS.forEach(function(r){
+ var p="r."+r.id+".";var box=el("div",{class:"req"});
+ box.appendChild(el("h3",null,r.t));
+ var w=el("div",{class:"what"});var ul=el("ul");r.d.forEach(function(x){ul.appendChild(el("li",null,x));});w.appendChild(ul);box.appendChild(w);
+ var m=el("div",{class:"meta"});
+ var a=el("div");var la=el("label",{for:"f-"+p+"owner"},"Who’s looking after this (usually "+r.w.toLowerCase()+")");var ia=el("input",{type:"text","data-k":p+"owner",id:"f-"+p+"owner"});a.appendChild(la);a.appendChild(ia);
+ var s=el("div");var ls=el("label",{for:"f-"+p+"status"},"Status");var ss=selectEl(p+"status",["Not started","In progress","Done","Not available","Not relevant"],"Status");ss.id="f-"+p+"status";s.appendChild(ls);s.appendChild(ss);
+ m.appendChild(a);m.appendChild(s);box.appendChild(m);
+ var n=el("div",{class:"notes"});var ln=el("label",{for:"f-"+p+"notes",style:"display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#6b6a67;font-weight:700;margin-bottom:4px;"},"Notes");var tn=el("textarea",{"data-k":p+"notes",id:"f-"+p+"notes",style:"min-height:56px;"});n.appendChild(ln);n.appendChild(tn);box.appendChild(n);
+ box.appendChild(uploader("req-"+r.id));
+ rh.appendChild(box);
+});
+
+function uploader(item){
+ var wrap=el("div",{class:"up"});
+ var inp=el("input",{type:"file",multiple:"multiple","aria-label":"Attach files"});
+ var msg=el("span",{class:"upmsg"},"");
+ var list=el("ul",{class:"files","data-files":item});
+ wrap.appendChild(inp);wrap.appendChild(msg);
+ var outer=el("div");outer.appendChild(wrap);outer.appendChild(list);
+ inp.addEventListener("change",function(){
+  var files=Array.prototype.slice.call(inp.files||[]);inp.value="";
+  files.reduce(function(chain,f){return chain.then(function(){return sendFile(item,f,msg,list);});},Promise.resolve());
+ });
+ return outer;
+}
+function sendFile(item,f,msg,list){
+ if(f.size>MAX_UPLOAD){msg.textContent=f.name+" is over 4.5 MB. Email it to simon.holloway@viamedia.co.nz or share a link in the notes.";return Promise.resolve();}
+ msg.textContent="Uploading "+f.name+"…";
+ return new Promise(function(res){
+  var rd=new FileReader();
+  rd.onload=function(){
+   var b64=String(rd.result).split(",")[1]||"";
+   post({action:"upload",item:item,name:clean(f.name).replace(/\s+/g," "),data:b64,by:clean(who)||"Unnamed"}).then(function(){
+    msg.textContent="";addFileRow(list,{name:clean(f.name),by:clean(who)||"Unnamed"});res();
+   }).catch(function(){msg.textContent="Upload of "+f.name+" failed. Try again, or email it to simon.holloway@viamedia.co.nz.";res();});
+  };
+  rd.onerror=function(){msg.textContent="Couldn’t read "+f.name+".";res();};
+  rd.readAsDataURL(f);
+ });
+}
+function addFileRow(list,o){var li=el("li",null,o.name+(o.by?"  ·  added by "+o.by:""));list.appendChild(li);}
+
+function updateCounts(){
+ BRANDS.forEach(function(b){
+  var keys=["outcome","otype","measure","buyer","gap","running"];var n=0;
+  keys.forEach(function(k){var v=store["b."+b.id+"."+k];if(v&&String(v).trim())n++;});
+  var c=document.querySelector('[data-cnt="'+b.id+'"]');if(c)c.textContent=n?n+" of "+keys.length+" answered":"Not started";
+ });
+}
+
+function renderQuestions(){
+ var host=$("#vmqs");host.textContent="";
+ var qs=Object.keys(store).filter(function(k){return k.indexOf("q:")===0;}).sort();
+ if(!qs.length){host.appendChild(el("p",{class:"empty"},"No questions yet."));return;}
+ qs.forEach(function(k){
+  var q=store[k]||{};var id=k.slice(2);
+  var box=el("div",{class:"vmq"});box.appendChild(el("div",{class:"from"},(q.from||"Via Media")+(q.date?" · "+q.date:"")));
+  box.appendChild(el("p",null,q.q||""));
+  var t=el("textarea",{"data-k":"a:"+id,"aria-label":"Answer"});t.value=store["a:"+id]||"";box.appendChild(t);
+  host.appendChild(box);bind(t);grow(t);
+ });
+}
+
+function fill(){
+ Array.prototype.forEach.call(document.querySelectorAll("[data-k]"),function(n){
+  var k=n.getAttribute("data-k");if(store[k]!==undefined&&store[k]!==null){n.value=store[k];}
+  if(n.tagName==="TEXTAREA")grow(n);
+ });
+ Object.keys(store).forEach(function(k){
+  if(k.indexOf("upload:")!==0)return;var o=store[k];if(!o||!o.item)return;
+  var list=document.querySelector('[data-files="'+o.item+'"]');if(list)addFileRow(list,o);
+ });
+ renderQuestions();updateCounts();
+}
+
+Array.prototype.forEach.call(document.querySelectorAll("[data-k]"),bind);
+
+function load(){
+ statusSet("Loading…");
+ return post({action:"load"}).then(function(t){
+  var j;try{j=JSON.parse(t);}catch(e){j={fields:{}};}
+  store=j.fields||{};delete store._end;fill();statusSet("Up to date "+hhmm());
+ }).catch(function(){statusSet("Couldn’t load saved answers. Refresh to try again.",true);renderQuestions();});
+}
+load();
+window.addEventListener("beforeunload",function(e){if(pending||Object.keys(failed).length){e.preventDefault();e.returnValue="";}});
+})();
+</script>
+</body>
+</html>

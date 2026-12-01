@@ -73,6 +73,10 @@
       "destination": "/lp/audits/:token/index.html"
     },
     {
+      "source": "/lp/planning/:token",
+      "destination": "/lp/planning/:token/index.html"
+    },
+    {
       "source": "/media-kit/:brand",
       "destination": "/media-kit/:brand/index.html"
     },
