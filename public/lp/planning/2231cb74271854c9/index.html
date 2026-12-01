@@ -245,14 +245,15 @@ function save(k,v){
   setTimeout(function(){if(failed[k]!==undefined&&store[k]===failed[k])save(k,failed[k]);},8000);
  });
 }
+function cur(k){return store[k]===undefined?"":store[k];}
 function bind(node){
  var k=node.getAttribute("data-k");if(!k)return;
  var isSel=node.tagName==="SELECT";
  var h=function(){clearTimeout(timers[k]);var v=node.value;
   if(isSel){save(k,v);updateCounts();return;}
-  timers[k]=setTimeout(function(){if(store[k]!==v){save(k,v);updateCounts();}},1100);};
+  timers[k]=setTimeout(function(){if(cur(k)!==v){save(k,v);updateCounts();}},1100);};
  node.addEventListener(isSel?"change":"input",h);
- if(!isSel)node.addEventListener("blur",function(){var v=node.value;if(store[k]!==v&&v!==undefined){clearTimeout(timers[k]);save(k,v);updateCounts();}});
+ if(!isSel)node.addEventListener("blur",function(){var v=node.value;if(v!==undefined&&cur(k)!==v){clearTimeout(timers[k]);save(k,v);updateCounts();}});
  if(node.tagName==="TEXTAREA"){node.addEventListener("input",function(){grow(node);});}
 }
 function grow(t){t.style.height="auto";t.style.height=Math.max(76,t.scrollHeight+2)+"px";}
