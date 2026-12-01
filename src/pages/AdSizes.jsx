@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom'
 import {
   DIGITAL,
   DIGITAL_NOTE,
+  DIGITAL_COPY,
   DIGITAL_SCHEDULING,
   PRINT,
   SOCIAL,
@@ -60,6 +61,7 @@ function DigitalCard({ units }) {
       {units.map((u) => (
         <UnitRow key={u.name} thumb={<DigitalThumb unit={u} />} name={u.name} size={`${u.w} × ${u.h}px`} />
       ))}
+      <CopyList rows={DIGITAL_COPY} />
       <div className="flex gap-3 items-start my-4 rounded-[10px] bg-off px-4 py-3">
         <Icon name="calendar" className="w-[18px] h-[18px] text-muted mt-[2px] shrink-0" />
         <p className="text-[13px] text-dim leading-[1.55]">{DIGITAL_SCHEDULING}</p>
@@ -84,15 +86,22 @@ function SocialCard() {
           </div>
         </div>
       ))}
-      <dl className="my-3 grid sm:grid-cols-[140px_1fr] gap-x-4">
-        {SOCIAL_COPY.map(([k, v]) => (
-          <div key={k} className="contents">
-            <dt className="text-[13px] font-semibold text-ink pt-2 sm:py-2 sm:border-b sm:border-black/10">{k}</dt>
-            <dd className="m-0 text-[13px] text-muted leading-[1.55] pb-2 sm:py-2 border-b border-black/10">{v}</dd>
-          </div>
-        ))}
-      </dl>
+      <CopyList rows={SOCIAL_COPY} />
     </ChannelCard>
+  )
+}
+
+// Label / rule rows used under the Digital and Social units.
+function CopyList({ rows }) {
+  return (
+    <dl className="my-3 grid sm:grid-cols-[140px_1fr] gap-x-4">
+      {rows.map(([k, v]) => (
+        <div key={k} className="contents">
+          <dt className="text-[13px] font-semibold text-ink pt-2 sm:py-2 sm:border-b sm:border-black/10">{k}</dt>
+          <dd className="m-0 text-[13px] text-muted leading-[1.55] pb-2 sm:py-2 border-b border-black/10">{v}</dd>
+        </div>
+      ))}
+    </dl>
   )
 }
 

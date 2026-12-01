@@ -4,6 +4,13 @@
 export const DIGITAL_NOTE =
   'Supply at the exact sizes listed, RGB, flat JPG or PNG. Do not supply oversized or double-size files — they are not scaled down.'
 
+export const DIGITAL_COPY = [
+  [
+    'Links',
+    'One destination URL per creative. We add UTM tags so you can see which campaign sent each visit. Supply any tracking parameters or internal references you need with each URL.',
+  ],
+]
+
 export const DIGITAL_SCHEDULING =
   'Digital campaign dates are flexible. A campaign can align with a print issue, run to calendar months, or run for a set period.'
 
