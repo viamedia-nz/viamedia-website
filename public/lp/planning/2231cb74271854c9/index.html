@@ -21,7 +21,9 @@ body{background:var(--stone);color:var(--ink2);font-family:'Montserrat',Arial,He
 .titleblock .strap{margin:6px 0 0;font-weight:700;font-size:16px;color:var(--ink2);}
 .whois{background:var(--cream);border:1px solid var(--stone);border-radius:6px;padding:12px 14px;min-width:260px;}
 .whois label{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:6px;}
-.intro{margin:20px 24px 0;display:grid;grid-template-columns:1fr 1fr;gap:16px 28px;}
+.intro{margin:20px 24px 0;max-width:760px;}
+.intro .ilabel{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 6px;}
+.intro .steps{margin-top:6px;}
 .intro p{margin:0 0 10px;}
 .intro b{color:var(--ink);}
 .steps{margin:0;padding-left:20px;}
@@ -86,7 +88,7 @@ details[open] summary .chev{transform:rotate(90deg);}
 .empty{margin:14px 24px 0;color:var(--muted);font-size:14px;}
 .foot{margin:36px 24px 0;padding-top:14px;border-top:1px solid var(--stone);font-size:13px;color:var(--muted);}
 .saving-flag{font-size:12px;color:var(--muted);margin-left:6px;}
-@media (max-width:760px){.intro,.req .meta{grid-template-columns:1fr;}.three{grid-template-columns:1fr;}table.sort td:first-child{width:auto;}}
+@media (max-width:760px){.req .meta{grid-template-columns:1fr;}.three{grid-template-columns:1fr;}table.sort td:first-child{width:auto;}}
 @media print{.band{position:static;}body{background:#fff;padding:0;}.sheet{box-shadow:none;}details.brand{break-inside:avoid;}}
 </style>
 </head>
@@ -101,27 +103,24 @@ details[open] summary .chev{transform:rotate(90deg);}
 <div class="titleblock">
 <div>
 <h1>NTAW Holdings NZ<br>2027 marketing planning</h1>
-<p class="strap">Outcomes first, then everything that sits behind them</p>
 </div>
 <div class="whois">
 <label for="whoami">Your name</label>
-<input type="text" id="whoami" placeholder="So we know who added what" autocomplete="name">
+<input type="text" id="whoami" placeholder="Your name" autocomplete="name">
 </div>
 </div>
 
 <div class="intro">
-<div>
-<p><b>How this works.</b> For each brand, start with the result you want by the end of 2027. The questions underneath then work back from that result: where the brand is now, what stands in the way, and what we need to see to plan it properly.</p>
+<p class="ilabel">Instructions</p>
+<p>For each brand, start with the result you want by the end of 2027. The questions underneath then work back from that result: where the brand is now, what stands in the way, and what we need to see to plan it properly.</p>
 <p>What you tell us here becomes the brief for the audit. The audit becomes the evidence behind your 2027 plan and budget.</p>
-</div>
-<div>
 <ol class="steps">
+<li>Enter your name in the &ldquo;Your name&rdquo; box at the top of the page. If several people from your team add information, we&rsquo;ll know who entered what.</li>
 <li>Everything saves as you type. Come back to this page as often as you like.</li>
 <li>Skip anything you don&rsquo;t know yet. Rough figures and short notes are fine.</li>
 <li>Share this link with your team. Section 4 is for the people who hold the numbers and the logins.</li>
-<li>We&rsquo;ll add questions to section 5 as we work through what you send.</li>
+<li>We&rsquo;ll add questions to section 5 as your answers come in.</li>
 </ol>
-</div>
 </div>
 
 <nav class="toc" aria-label="Sections">
