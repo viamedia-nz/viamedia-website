@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industrial Tube NZ Google Ads audit</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  /* Via Media report system: dark hero, light content bands, red accent; status colours carry health and priority. Single light theme by choice (client report, prints). */
+  :root {
+    --white:#FFFFFF; --off:#F4F3F0; --stone:#E2E0DC;
+    --ink:#111110; --ink2:#2A2A28; --muted:#5A5955; --line:rgba(0,0,0,0.10); --line-md:rgba(0,0,0,0.18);
+    --red:#D4001A; --red-dark:#A80015; --steel:#354757;
+    --hero-left:#1A1918; --hero-right:#354757;
+    --crit:#B3261E; --poor:#D9622B; --fair:#D4A017; --good:#6E9F3A; --strong:#1E7A4C;
+    --high:#B3261E; --medium:#B86A00; --low:#2F5F8A; --pending:#6B6A67;
+    --font:'Montserrat', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+    --wrap:1040px;
+    color-scheme: light;
+  }
+  *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+  html { -webkit-text-size-adjust:100%; }
+  body { font-family:var(--font); color:var(--ink2); background:var(--off); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:var(--wrap); margin:0 auto; }
+  .section { padding:72px 24px; }
+  .section--white { background:var(--white); }
+  h1, h2, h3 { color:var(--ink); line-height:1.12; letter-spacing:-0.015em; text-wrap:balance; }
+  h2 { font-size:clamp(1.6rem, 3.6vw, 2.3rem); font-weight:800; margin-bottom:14px; }
+  h3 { font-size:1.12rem; font-weight:700; }
+  .eyebrow { font-weight:700; font-size:0.72rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--red); display:inline-flex; align-items:center; gap:10px; margin-bottom:14px; }
+  .eyebrow::before { content:""; width:26px; height:2px; background:var(--red); }
+  .lede { font-size:1.08rem; font-weight:500; color:var(--ink2); }
+  .note { font-size:0.86rem; color:var(--muted); }
+  .pending { display:inline-block; background:#EEEDEA; border:1px dashed var(--line-md); color:var(--muted); font-weight:600; font-size:0.85em; padding:1px 8px; border-radius:6px; }
+  .num { font-variant-numeric:tabular-nums; }
+
+
+  /* Hero */
+  .hero { background:linear-gradient(105deg, var(--hero-left) 0%, var(--hero-left) 42%, var(--hero-right) 100%); color:#F4F3F0; padding:36px 24px 64px; position:relative; }
+  .hero::after { content:""; position:absolute; left:0; right:0; bottom:0; height:5px; background:linear-gradient(90deg, var(--red), var(--red-dark)); }
+  .wordmark { height:52px; width:auto; color:#F4F3F0; display:block; }
+  .hero__inner { max-width:var(--wrap); margin:0 auto; }
+  .hero h1 { color:#fff; font-size:clamp(2rem, 5vw, 3.2rem); font-weight:900; margin-top:56px; }
+  .hero__sub { margin-top:12px; font-size:clamp(1.05rem, 2.4vw, 1.4rem); font-weight:700; color:#fff; }
+  .hero__meta { margin-top:32px; display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:18px; border-top:1px solid rgba(255,255,255,0.16); padding-top:20px; }
+  .hero__meta dt { font-size:0.68rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:rgba(244,243,240,0.62); }
+  .hero__meta dd { font-size:0.95rem; font-weight:600; color:#fff; margin-top:4px; }
+
+  /* Short version */
+  .points { margin-top:30px; display:grid; gap:12px; counter-reset:pt; }
+  .point { display:grid; grid-template-columns:44px 1fr; gap:18px; background:var(--white); border:1px solid var(--line); border-radius:14px; padding:20px 22px; }
+  .point::before { counter-increment:pt; content:counter(pt); font-weight:900; font-size:1.7rem; color:var(--red); line-height:1; }
+  .point strong { display:block; color:var(--ink); font-size:1.04rem; margin-bottom:4px; }
+  .point p { color:var(--muted); }
+  .verdict { margin-top:18px; display:flex; gap:16px; align-items:center; border-left:4px solid var(--ink); background:var(--white); border-radius:0 12px 12px 0; padding:16px 22px; }
+  .verdict b { font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink); }
+
+  /* At a glance: infographic cards */
+  .glance { margin-top:28px; display:grid; grid-template-columns:repeat(6, 1fr); gap:16px; }
+  .g { background:var(--white); border:1px solid var(--line); border-radius:18px; padding:22px 22px 18px; display:flex; flex-direction:column; gap:10px; min-width:0; }
+  .g--2 { grid-column:span 2; } .g--3 { grid-column:span 3; } .g--4 { grid-column:span 4; }
+  .g--risk { border-top:5px solid var(--poor); }
+  .g--opp { border-top:5px solid var(--good); }
+  .g--dark { background:linear-gradient(135deg, var(--hero-left) 0%, var(--hero-right) 100%); border:none; color:#F4F3F0; }
+  .g__kicker { font-size:0.68rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); }
+  .g--dark .g__kicker { color:rgba(244,243,240,0.7); }
+  .g__big { font-weight:900; font-size:clamp(2.2rem, 4.6vw, 3.1rem); line-height:1; letter-spacing:-0.03em; color:var(--ink); }
+  .g--dark .g__big { color:#fff; }
+  .g__title { font-weight:800; font-size:1.25rem; line-height:1.25; color:var(--ink); }
+  .g__label { font-weight:600; font-size:0.95rem; color:var(--ink2); line-height:1.4; }
+  .g__note { font-size:0.84rem; color:var(--muted); }
+  .g__src { margin-top:auto; padding-top:6px; font-size:0.74rem; color:var(--muted); }
+  .g--dark .g__src { color:rgba(244,243,240,0.6); }
+  .g__row { display:flex; gap:20px; align-items:flex-start; justify-content:space-between; }
+  .g__row--center { align-items:center; justify-content:flex-start; }
+  .split { display:flex; height:16px; border-radius:100px; overflow:hidden; gap:2px; margin-top:6px; }
+  .split--tall { height:26px; border-radius:8px; }
+  .key { list-style:none; display:grid; gap:6px; font-size:0.86rem; color:var(--ink2); }
+  .key li { display:flex; align-items:baseline; gap:8px; }
+  .key i { flex:none; width:11px; height:11px; border-radius:3px; transform:translateY(1px); }
+  .key b { font-weight:800; color:var(--ink); }
+  .key--dark, .key--dark b { color:#fff; }
+  .key--grid { grid-template-columns:1fr 1fr; gap:6px 18px; }
+  .key--small { font-size:0.78rem; gap:3px 14px; grid-template-columns:1fr 1fr; }
+  .key__total { font-weight:700; color:var(--ink); padding-top:4px; border-top:1px solid var(--line); }
+  .waffle { flex:none; display:grid; grid-template-columns:repeat(10, 13px); gap:3px; }
+  .w { width:13px; height:13px; border-radius:3px; }
+  .w--bad { background:var(--poor); } .w--ok { background:var(--good); }
+  .dots { display:flex; flex-wrap:wrap; gap:4px; align-items:center; }
+  .dots i { width:9px; height:9px; border-radius:50%; background:#C9C6C0; }
+  .dots i.dots__one { width:16px; height:16px; background:var(--red); margin-left:4px; }
+  .callout { display:flex; gap:14px; align-items:center; background:var(--off); border-radius:12px; padding:12px 16px; font-size:0.88rem; color:var(--ink2); }
+  .callout__n { font-weight:900; font-size:2rem; color:var(--crit); line-height:1; }
+  .stack { display:flex; height:22px; border-radius:6px; overflow:hidden; gap:2px; }
+  .donut { width:132px; height:132px; flex:none; }
+  .hb { list-style:none; display:grid; gap:7px; font-size:0.84rem; }
+  .hb li { display:grid; grid-template-columns:118px 1fr 34px; gap:10px; align-items:center; }
+  .hb__l { color:var(--ink2); font-weight:600; }
+  .hb__t { height:12px; background:var(--off); border-radius:100px; overflow:hidden; display:block; }
+  .hb__t span { display:block; height:100%; border-radius:100px; }
+  .hb__v { text-align:right; font-weight:700; color:var(--ink); }
+  .tl { width:100%; height:auto; display:block; }
+  .chart { background:var(--off); border:1px solid var(--line); border-radius:16px; padding:22px 22px 16px; }
+  .chart h3 { font-size:1rem; margin-bottom:4px; }
+  .chart svg { width:100%; height:auto; display:block; margin-top:10px; }
+  .chart .src { font-size:0.76rem; color:var(--muted); margin-top:8px; }
+
+  /* Scorecard */
+  .scorecard { margin-top:28px; border:1px solid var(--line); border-radius:16px; overflow:hidden; background:var(--white); }
+  .sc-row { display:grid; grid-template-columns:1.1fr 1.5fr 1fr; gap:20px; align-items:center; padding:16px 22px; border-top:1px solid var(--line); }
+  .sc-row:first-child { border-top:none; }
+  .sc-head { background:var(--ink); color:#fff; font-size:0.7rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; padding:12px 22px; }
+  .sc-task { font-weight:700; color:var(--ink); }
+  .sc-task small { display:block; font-weight:500; color:var(--muted); font-size:0.76rem; letter-spacing:0.02em; margin-top:2px; }
+  .sc-what { font-size:0.92rem; color:var(--ink2); }
+  .gauge { display:grid; gap:6px; }
+  .gauge__bar { display:grid; grid-template-columns:repeat(5, 1fr); gap:3px; height:12px; }
+  .gauge__bar span { border-radius:3px; background:#E6E4E0; }
+  .gauge[data-level="1"] .gauge__bar span:nth-child(-n+1) { background:var(--crit); }
+  .gauge[data-level="2"] .gauge__bar span:nth-child(-n+2) { background:var(--poor); }
+  .gauge[data-level="3"] .gauge__bar span:nth-child(-n+3) { background:var(--fair); }
+  .gauge[data-level="4"] .gauge__bar span:nth-child(-n+4) { background:var(--good); }
+  .gauge[data-level="5"] .gauge__bar span:nth-child(-n+5) { background:var(--strong); }
+  .gauge__label { font-size:0.8rem; font-weight:700; color:var(--ink); }
+  .gauge[data-level="0"] .gauge__label { color:var(--muted); font-weight:600; }
+  .legend { margin-top:12px; display:flex; flex-wrap:wrap; gap:16px; font-size:0.78rem; color:var(--muted); }
+  .legend i { display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:6px; vertical-align:-2px; }
+
+  /* Findings accordion */
+  .toolbar { margin-top:22px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+  .toolbar__hint { font-size:0.88rem; color:var(--muted); font-weight:600; }
+  .btn { font:inherit; font-size:0.82rem; font-weight:700; color:var(--ink); background:var(--white); border:1px solid var(--line-md); border-radius:100px; padding:7px 16px; cursor:pointer; }
+  .btn:hover { border-color:var(--ink); }
+  .btn:focus-visible, summary:focus-visible { outline:3px solid var(--red); outline-offset:3px; }
+  .findings { margin-top:12px; display:grid; gap:10px; }
+  details.finding { background:var(--white); border:1px solid var(--line); border-left:6px solid var(--pending); border-radius:12px; }
+  details.finding[data-p="high"] { border-left-color:var(--high); }
+  details.finding[data-p="medium"] { border-left-color:var(--medium); }
+  details.finding[data-p="low"] { border-left-color:var(--low); }
+  details.finding > summary { list-style:none; cursor:pointer; display:grid; grid-template-columns:auto 1fr auto; gap:16px; align-items:center; padding:18px 22px; }
+  details.finding > summary::-webkit-details-marker { display:none; }
+  .ftitle { font-weight:800; color:var(--ink); font-size:1.05rem; line-height:1.3; }
+  .fsum { display:block; font-weight:500; font-size:0.9rem; color:var(--muted); margin-top:3px; }
+  .chev { width:22px; height:22px; transition:transform .2s ease; color:var(--ink); }
+  details[open] .chev { transform:rotate(180deg); }
+  .tag { display:inline-block; min-width:84px; text-align:center; font-size:0.66rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#fff; border-radius:100px; padding:5px 11px; white-space:nowrap; }
+  .tag--high { background:var(--high); } .tag--medium { background:var(--medium); } .tag--low { background:var(--low); }
+  .fbody { padding:0 22px 22px 22px; display:grid; gap:14px; border-top:1px solid var(--line); padding-top:18px; margin:0 0 0 0; }
+  .fbody dl { display:grid; grid-template-columns:110px 1fr; gap:10px 18px; }
+  .fbody dt { font-size:0.72rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); padding-top:3px; }
+  .fbody dd { color:var(--ink2); max-width:72ch; }
+  .fbody .chart { margin-top:4px; }
+
+  /* Fix list */
+  .lanes { margin-top:28px; display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; align-items:start; }
+  .lane { background:var(--off); border:1px solid var(--line); border-radius:16px; padding:16px; }
+  .lane__head { display:flex; align-items:baseline; justify-content:space-between; padding:2px 4px 12px; }
+  .lane__head h3 { font-size:1rem; text-transform:uppercase; letter-spacing:0.12em; }
+  .lane__head span { font-size:0.78rem; color:var(--muted); font-weight:600; }
+  .fix { background:var(--white); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-top:10px; }
+  .fix:first-of-type { margin-top:0; }
+  .fix__top { display:flex; gap:10px; align-items:baseline; }
+  .fix__n { font-weight:900; color:var(--red); font-size:1.1rem; min-width:22px; }
+  .fix__t { font-weight:700; color:var(--ink); line-height:1.35; }
+  .fix__why { margin-top:6px; font-size:0.88rem; color:var(--muted); }
+  .fix__meta { margin-top:10px; display:flex; flex-wrap:wrap; gap:6px; }
+  .chip { font-size:0.72rem; font-weight:600; color:var(--ink2); background:var(--off); border:1px solid var(--line); border-radius:100px; padding:3px 10px; }
+
+  /* Tracker table */
+  .ttable { margin-top:26px; width:100%; border-collapse:separate; border-spacing:0; background:var(--white); border:1px solid var(--line); border-radius:16px; overflow:hidden; font-size:0.92rem; }
+  .ttable th { background:var(--ink); color:#fff; text-align:left; font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; padding:12px 16px; font-weight:700; }
+  .ttable td { padding:14px 16px; border-top:1px solid var(--line); vertical-align:top; }
+  .ttable td:first-child { font-weight:700; color:var(--ink); width:26%; }
+  .pill { display:inline-block; font-size:0.72rem; font-weight:700; border-radius:100px; padding:3px 10px; white-space:nowrap; }
+  .pill--ok { background:#E3F1E8; color:#155C38; }
+  .pill--no { background:#F8E1DF; color:#8E1D17; }
+  .pill--part { background:#F7ECD6; color:#7A4A00; }
+  .pill--wait { background:#ECEBE8; color:#4F4E4A; }
+  .tablewrap { overflow-x:auto; }
+
+  /* Strategy */
+  .strat { margin-top:26px; display:grid; gap:10px; }
+  .strat__row { display:grid; grid-template-columns:220px 1fr; gap:20px; background:var(--white); border:1px solid var(--line); border-radius:12px; padding:16px 20px; }
+  .strat__row b { color:var(--ink); }
+
+  /* Basis + glossary */
+  .basis { margin-top:22px; background:var(--white); border:1px solid var(--line); border-left:4px solid var(--steel); border-radius:0 12px 12px 0; padding:18px 22px; font-size:0.94rem; }
+  details.gloss { margin-top:18px; background:var(--white); border:1px solid var(--line); border-radius:12px; }
+  details.gloss > summary { cursor:pointer; padding:16px 22px; font-weight:700; color:var(--ink); list-style:none; display:flex; justify-content:space-between; align-items:center; }
+  details.gloss > summary::-webkit-details-marker { display:none; }
+  .gloss dl { padding:0 22px 20px; display:grid; grid-template-columns:200px 1fr; gap:10px 20px; font-size:0.92rem; }
+  .gloss dt { font-weight:700; color:var(--ink); }
+
+  .footer { background:var(--ink); color:rgba(244,243,240,0.66); padding:34px 24px 40px; font-size:0.86rem; }
+  .footer .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; border-top:1px solid rgba(255,255,255,0.14); padding-top:24px; }
+  .footer b { color:#F4F3F0; font-weight:600; }
+
+  @media (max-width: 860px) {
+    .glance { grid-template-columns:1fr; }
+    .g--2, .g--3, .g--4 { grid-column:auto; }
+    .lanes { grid-template-columns:1fr; }
+    .sc-row { grid-template-columns:1fr; gap:8px; }
+    .sc-head { display:none; }
+    .strat__row { grid-template-columns:1fr; gap:4px; }
+  }
+  @media (max-width: 560px) {
+    .section { padding:52px 16px; }
+    .hero { padding:28px 16px 52px; }
+    .key--grid, .key--small { grid-template-columns:1fr; }
+    .g__row { flex-direction:column; }
+    .fbody dl, .gloss dl { grid-template-columns:1fr; gap:2px; }
+    .fbody dd { margin-bottom:8px; }
+    details.finding > summary { grid-template-columns:1fr auto; }
+    details.finding > summary .tag { grid-column:1 / -1; justify-self:start; }
+  }
+  @media (prefers-reduced-motion: reduce) { .chev { transition:none; } }
+  @media print {
+    * { -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; }
+    .draft, .toolbar { display:none; }
+    .section { padding:32px 20px; }
+    details.finding, .fix, .point, .sc-row, .strat__row, .g { break-inside:avoid; }
+  }
+
+  .g--6 { grid-column:span 6; }
+  .scrollx { overflow-x:auto; }
+  @media (max-width: 560px) { .scrollx .tl { min-width:720px; } }
+  @media (max-width: 860px) { .g--6 { grid-column:auto; } }
+  .g--alert { border-top:5px solid var(--crit); }
+  .risk__head { display:block; }
+  .risk__big { font-weight:900; font-size:clamp(2rem, 4.6vw, 3rem); line-height:1; letter-spacing:-0.03em; color:var(--crit); }
+  .risk__of { font-weight:700; font-size:1.05rem; color:var(--ink); line-height:1.35; margin-top:8px; }
+  .risk__max { font-size:0.95rem; font-weight:600; color:var(--ink2); }
+  .risk__max b { color:var(--crit); font-weight:800; }
+  .risk__to { color:#C9625B; font-weight:800; }
+  .risk__bar { width:100%; height:auto; display:block; margin-top:6px; }
+  .risk__key { list-style:none; display:grid; grid-template-columns:repeat(3, 1fr); gap:12px 22px; font-size:0.86rem; color:var(--ink2); }
+  .risk__key li { display:grid; grid-template-columns:16px 1fr; gap:8px; align-items:start; }
+  .risk__key i { width:16px; height:16px; border-radius:3px; margin-top:2px; }
+  .risk__key b { display:block; color:var(--ink); font-weight:800; }
+  @media (max-width: 860px) { .risk__key { grid-template-columns:1fr; } }
+  /* Draft strip */
+  .draft { background:#FFF4D6; color:#5A4300; font-size:0.86rem; font-weight:600; padding:10px 24px; text-align:center; border-bottom:1px solid #EBD38A; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;overflow:hidden;">
+  <symbol id="vm-wordmark" viewBox="0 0 1326 432">
+    <path d="M235,0c111.664,10.915,197.86,102.283,198.111,215.515.251,113.616-86.089,205.547-198.111,216.485h-36C93.719,421.662,9.794,339.837,1.412,232.168c-.819-10.521-.817-21.823,0-32.324C9.797,92.111,93.712,10.391,199,0h36Z" fill="currentColor"/>
+    <path d="M1326,269.118v17.835c-7.93,3.41-16.787,4.077-25.378,1.376-8.358-2.629-12.629-9.363-12.967-18.814-7.294,22.822-35.432,25.527-53.286,16.214-9.909-5.169-14.838-14.626-14.72-25.739.217-20.406,15.561-27.725,33.583-30.722l33.364-5.548c.352-5.647.16-11.721-2.932-16.272-3.688-5.425-10.564-6.2-16.652-5.828-8.9.544-14.859,6.78-14.520,16.138l-27.583-.125c-.002-14.517,7.24-26.232,19.561-32.412,16.426-8.239,36.154-8.217,52.479.803,10.214,5.644,17.131,16.93,17.229,28.81l.443,53.789,11.378.494ZM1284.055,256.048c1.842-4.622,2.455-9.007,2.477-13.96l-27.615,4.783c-4.805.832-9.177,4.464-10.155,8.373-1.147,4.585-.715,10.73,3.837,13.09,12.054,6.249,26.527.078,31.456-12.287Z" fill="currentColor"/>
+    <path d="M919.126,288.282l-.307-101.609-40.391,100.988c-3.756.668-7.173.674-11.686.294l-40.749-99.924-.53,100.204-27.984-.024-.011-144.12,37.975-.137,37.198,94.533,36.861-94.41,37.517-.099-.052,144.26-27.841.044Z" fill="currentColor"/>
+    <path d="M1128.216,286.543c-21.168,11.032-46.094,1.182-55.379-20.536-7.979-18.663-8.691-40.283-1.191-59.06,8.288-20.75,29.334-31.654,50.464-26.216,10.01,2.576,15.324,9.337,20.216,18.962l.246-55.724,27.963.15-.02,143.841-20.946-.023-5.081-21.93c-4.344,7.852-7.626,16.03-16.272,20.536ZM1140.546,217.789c-3.88-9.96-12.646-15.813-22.947-15.193-9.784.589-17.833,7.013-20.732,17.265-3.388,11.979-2.913,25.118,3.051,36.349,4.157,7.827,12.822,11.336,21.307,10.578,21.945-1.959,26.058-31.703,19.32-49Z" fill="currentColor"/>
+    <polygon points="587.633 143.91 617.78 143.865 567.948 287.932 535.647 288.018 485.222 144.096 515.956 144.012 551.716 249.564 587.633 143.91" fill="currentColor"/>
+    <path d="M675.041,286.35c-10.962-4.919-16.147-14.951-16.079-26.357.117-19.728,15.055-27.585,32.392-30.488l34.683-5.808c.207-5.219-.016-10.918-2.424-15.322-3.114-5.697-9.643-6.852-15.568-6.876-9.642-.039-16.572,6.301-16.308,16.264l-27.434-.06c-.349-14.074,7.235-26.401,19.65-32.607,13.444-6.721,28.04-7.388,42.493-3.388,15.743,4.357,27.139,17.493,27.247,34.423l.335,52.517,10.983.228-.035,18.199c-8.609,3.686-17.907,3.923-26.602.651-7.267-2.734-10.342-8.815-11.64-17.282-7.685,21.345-33.531,24.39-51.694,15.906ZM692.557,268.679c12.223,5.583,25.782-.491,30.694-12.281,1.935-4.645,2.542-9.063,2.641-14.301l-27.205,4.64c-4.878.832-9.483,4.534-10.466,8.11-1.419,5.156-.819,11.478,4.337,13.832Z" fill="currentColor"/>
+    <path d="M994.878,264.197c9.85,6.639,28.964,4.741,33.494-9.712l26.921.089c-5.668,32.208-41.174,42.216-67.578,32.595-32.416-11.811-39.377-53.531-25.874-81.476s52.964-34.264,76.909-16.383c15.923,11.891,20.651,33.174,19.349,52.917l-73.914.067c.572,8.417,3.466,17.032,10.692,21.903ZM984.734,224.242l44.628-.023c-.167-7.385-2.671-14.601-8.703-18.925-7.99-5.729-19.949-5.462-27.591.786-5.521,4.513-8.199,11.526-8.333,18.162Z" fill="currentColor"/>
+    <polygon points="650.243 287.913 622.225 287.951 622.267 181.753 650.229 181.827 650.243 287.913" fill="currentColor"/>
+    <polygon points="1210.783 287.849 1182.999 288.043 1182.999 181.82 1210.729 181.752 1210.783 287.849" fill="currentColor"/>
+    <path d="M1196.508,168.821c-9.248-.171-15.164-6.208-15.253-14.809-.096-9.236,6.587-15.157,15.758-15.093,8.999.063,15.439,5.973,15.459,14.897.02,8.851-6.329,15.183-15.963,15.005Z" fill="currentColor"/>
+    <path d="M647.81,164.282c-6.207,6.287-17.22,6.02-23.156.101-5.428-5.413-5.463-15.42-.143-20.877,6.01-6.165,17.001-6.198,23.184-.194,5.412,5.255,5.763,15.25.116,20.97Z" fill="currentColor"/>
+    <polygon points="198.648 144.07 126.918 287.566 55.125 144.01 198.648 144.07" fill="#000000"/>
+    <polygon points="378.865 287.965 235.29 288.01 306.904 144.521 378.865 287.965" fill="#000000"/>
+    <polygon points="235.02 287.661 199.004 288.049 198.987 144.306 234.984 144.262 235.02 287.661" fill="#000000"/>
+  </symbol>
+</svg>
+
+<div class="draft">Draft for review, prepared for our meeting on 2 December 2026. Items marked ‘Pending’ wait on information from you.</div>
+
+<header class="hero">
+  <div class="hero__inner">
+    <svg class="wordmark" viewBox="0 0 1326 432" role="img" aria-label="Via Media"><use href="#vm-wordmark"></use></svg>
+    <h1>Industrial Tube NZ Google Ads audit</h1>
+    <p class="hero__sub">Findings and prioritised fixes</p>
+    <dl class="hero__meta">
+      <div><dt>Prepared for</dt><dd>Katrina Evans, TGF Holdings</dd></div>
+      <div><dt>Period reviewed</dt><dd>26 Nov 2025 to 25 Nov 2026</dd></div>
+      <div><dt>Figures</dt><dd>NZ$, excluding GST</dd></div><div><dt>Audit dates</dt><dd>26 Nov to 1 Dec 2026</dd></div>
+      <div><dt>Prepared by</dt><dd>Via Media</dd></div>
+    </dl>
+  </div>
+</header>
+
+<!-- SHORT VERSION -->
+<section class="section section--white" id="summary">
+  <div class="wrap">
+    <div class="eyebrow">Overview</div>
+    <h2>Key points</h2>
+    <p class="lede">Industrial Tube NZ spent <span class="num">$20,375</span> on Google ads in the last 12 months. Google Ads counts one thing as a conversion: a purchase in the online shop. It recorded 42, worth $4,822. Trade enquiries by form or phone aren’t counted anywhere, so all three campaigns, including the Search campaign, whose ad groups cover precision, hygienic, and pre-galvanised tube, fencing, and tube processing, are steered towards shop purchases. That needs to be fixed first; then the spend can be judged on both shop sales and trade enquiries.</p>
+    <div class="points">
+      <div class="point"><div><strong>Trade enquiries and calls are not counted</strong><p>The contact form and phone calls aren’t counted in Google Ads or Google Analytics. The enquiry actions set up in Google Ads import events that Google Analytics never records, and an older action still depends on Universal Analytics, which Google switched off in 2024.</p></div></div>
+      <div class="point"><div><strong>A quarter of the spend ran outside Google Search, with no conversions</strong><p>The Search campaign also shows ads on other websites and apps: $2,607, 32% of its spend. Performance Max spent a further $2,043 on YouTube, other websites, Maps, and Gmail. None of it recorded a conversion.</p></div></div>
+      <div class="point"><div><strong>Some search spend reaches people looking for another business</strong><p>Of the spend on the most-clicked searches, 23% went on searches for other businesses by name, mostly Steel &amp; Tube. Two-thirds reached people searching for Industrial Tube by name or for the products you sell.</p></div></div>
+      <div class="point"><div><strong>Industrial Tube NZ’s tracking also runs on the Ag Steel and Australian sites</strong><p>29% of the page views in Industrial Tube NZ’s Google Analytics come from agsteel.co.nz and industrialtube.com.au, and visitors to those sites join Industrial Tube NZ’s advertising audiences.</p></div></div>
+      <div class="point"><div><strong>The shop is tracked in Google Ads, not in Google Analytics</strong><p>Google Ads records shop purchases with their value, including two test orders from a development copy of the shop. Google Analytics records no purchases. The product feed is approved and its prices match the shop, but it holds only cut lengths and hasn’t updated since 27 July.</p></div></div>
+      <div class="point"><div><strong>Your performance tracker can’t yet be filled reliably for Industrial Tube NZ</strong><p>See the reporting section below, which also sets out a short monthly watch report.</p></div></div>
+    </div>
+    <div class="verdict"><b>Verdict</b><span>At least 29% of the spend went on clicks unlikely to produce an enquiry or order, most of it ads outside Google Search that recorded no conversions. We recommend keeping spend at the current level while the tracking is fixed, switching off ads outside Google Search straight away, and moving that budget to searches for your products. Whether the shop purchases justify more spend depends on order values and margin. <span class="pending">Pending: order values</span></span></div>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<section class="section" id="numbers">
+  <div class="wrap">
+    <div class="eyebrow">Key figures</div>
+    <h2>Audit at a glance</h2>
+    <div class="glance">
+
+      <div class="g g--3 g--dark">
+        <div class="g__kicker">Google ad spend · 12 months</div>
+        <div class="g__big num">$20,375</div>
+        <div class="split" aria-hidden="true"><span style="width:42%;background:#9FB0BF"></span><span style="width:41%;background:var(--red)"></span><span style="width:17%;background:#D4A017"></span></div>
+        <ul class="key key--dark">
+          <li><i style="background:#9FB0BF"></i><b>42%</b> Search campaigns · $8,621</li>
+          <li><i style="background:var(--red)"></i><b>41%</b> Performance Max · $8,274</li>
+          <li><i style="background:#D4A017"></i><b>17%</b> Shopping · $3,480</li>
+        </ul>
+        <div class="g__src">Google Ads, ITM - NZ account, 26 Nov 2025 to 25 Nov 2026. About $1,700 a month, steady through the year.</div>
+      </div>
+
+      <div class="g g--3 g--risk">
+        <div class="g__kicker">What Google counts as a conversion</div>
+        <div class="g__big num" style="color:var(--poor)">42</div>
+        <div class="g__label">conversions recorded, all of them online shop purchases, worth $4,822</div>
+        <ul class="key">
+          <li><i style="background:var(--good)"></i>Shop purchases · 40</li>
+          <li><i style="background:var(--fair)"></i>Test orders from a development copy of the shop · 2</li>
+          <li><i style="background:var(--poor)"></i>Form enquiries and phone calls · not counted</li>
+        </ul>
+        <p class="g__note">Each conversion is a shop purchase made after an ad click, at the value the shop sends. Trade enquiries are not in the account.</p>
+        <div class="g__src">Google Ads conversion actions and the pages they triggered on, 12 months</div>
+      </div>
+
+      <div class="g g--6 g--alert">
+        <div class="g__kicker">Spend unlikely to produce enquiries or orders · 12 months</div>
+        <div class="risk__head">
+          <div class="risk__big num">$5,800<span class="risk__to"> to $8,700</span></div>
+          <div class="risk__of">of $20,375 in Google ad spend (29%, potentially 43%) went on clicks unlikely to produce an enquiry or order</div>
+        </div>
+        <div class="risk__max">The lower figure is seen in the account, and the upper figure is estimated from the pattern in the searches Google shows.</div>
+        <svg class="risk__bar" viewBox="0 0 1000 150" role="img" aria-label="Of $20,375 in Google ad spend, at least $5,800 (29%) and up to an estimated $8,700 (43%) went on clicks unlikely to produce enquiries or orders.">
+  <defs><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#E7A39E"/><rect width="4" height="10" fill="#B3261E"/></pattern></defs>
+  <rect x="0" y="56" width="1000" height="46" rx="8" fill="#DAD7D1"/>
+  <rect x="0" y="56" width="426.4" height="46" fill="url(#hatch)"/>
+  <rect x="0" y="56" width="286.6" height="46" fill="#B3261E"/>
+  <line x1="286.6" y1="30" x2="286.6" y2="108" stroke="#111110" stroke-width="2"/>
+  <line x1="426.4" y1="8" x2="426.4" y2="108" stroke="#111110" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="278.6" y="44" text-anchor="end" font-size="15" font-weight="800" fill="#111110">At least $5,800 · 29%</text>
+  <text x="434.4" y="22" text-anchor="start" font-size="15" font-weight="700" fill="#5A5955">Up to $8,700 · 43% (estimated)</text>
+  <text x="0" y="132" font-size="13" fill="#5A5955">$0</text>
+  <text x="1000" y="132" text-anchor="end" font-size="13" fill="#5A5955">$20,375 total Google ad spend</text>
+</svg>
+        <ul class="risk__key">
+          <li><i style="background:#B3261E"></i><span><b>At least $5,800</b>Seen in the account: ads on other websites and apps from the Search campaigns (about $2,900), Performance Max ads outside Google Search (about $2,000), and searches for other businesses or off-target searches (about $900).</span></li>
+          <li><i style="background-image:repeating-linear-gradient(45deg,#B3261E 0 4px,#E7A39E 4px 10px)"></i><span><b>Estimated, a further $2,900</b>Of the searches Google shows, 24% of spend went on searches unlikely to produce an enquiry or order. Google doesn’t show the searches behind about 51% of the search spend; applying the same 24% to the rest of the search spend gives this figure.</span></li>
+          <li><i style="background:#DAD7D1"></i><span><b>Not yet measurable: $11,700</b>Clicks on searches for Industrial Tube or the products you sell. Shop purchases from them are recorded; trade enquiries aren’t, so their full effect can’t be judged until enquiries are counted (fixes 1 and 7).</span></li>
+        </ul>
+        <div class="g__src">Google Ads search terms, network, and channel performance reports, 26 Nov 2025 to 25 Nov 2026. Estimates, rounded.</div>
+      </div>
+
+      <div class="g g--3 g--risk">
+        <div class="g__kicker">Outside Google Search · $4,958</div>
+        <div class="g__title">A quarter of all spend ran outside Google Search, with no conversions recorded</div>
+        <div class="split split--tall" aria-hidden="true"><span style="width:58.8%;background:var(--fair)"></span><span style="width:20.1%;background:var(--red)"></span><span style="width:19.3%;background:#D9622B"></span><span style="width:1.8%;background:#B9B6B0"></span></div>
+        <ul class="key key--grid">
+          <li><i style="background:var(--fair)"></i><b>59%</b> Search campaigns’ ads on other websites and apps · $2,915</li>
+          <li><i style="background:var(--red)"></i><b>20%</b> Performance Max on YouTube · $996</li>
+          <li><i style="background:#D9622B"></i><b>19%</b> Performance Max on other websites and apps · $956</li>
+          <li><i style="background:#B9B6B0"></i><b>2%</b> Performance Max on Maps, Discover, and Gmail · $91</li>
+        </ul>
+        <div class="callout"><span class="callout__n num">60%</span><span>of the Search campaign’s clicks came from ads on other websites and apps, not from searches.</span></div>
+        <div class="g__src">Google Ads network report (Search campaigns) and channel performance report (Performance Max), 12 months</div>
+      </div>
+
+      <div class="g g--3 g--risk">
+        <div class="g__kicker">500 most-clicked searches · $3,653</div>
+        <div class="g__big num" style="color:var(--poor)">24%</div>
+        <div class="g__label">of this spend went on searches unlikely to produce an enquiry or order, almost all for other businesses by name</div>
+        <div class="stack" aria-hidden="true"><span style="width:40%;background:#1E7A4C" title="Tube, pipe, and steel products: 40%"></span><span style="width:26%;background:#354757" title="Industrial Tube by name: 26%"></span><span style="width:23%;background:#B3261E" title="Other businesses by name: 23%"></span><span style="width:9%;background:#8C8A85" title="Buying steel, no product named: 9%"></span><span style="width:2%;background:#D9622B" title="Off-target: 1.5%"></span></div>
+        <ul class="key key--small"><li><i style="background:#1E7A4C"></i><b>40%</b> Tube, pipe, and steel products</li><li><i style="background:#354757"></i><b>26%</b> Industrial Tube by name</li><li><i style="background:#B3261E"></i><b>23%</b> Other businesses by name, mostly Steel &amp; Tube</li><li><i style="background:#8C8A85"></i><b>9%</b> Buying steel, no product named</li><li><i style="background:#D9622B"></i><b>1.5%</b> Off-target (aluminium, bar, fittings)</li></ul>
+        <p class="g__note">Searches for Industrial Tube or the products you sell took 67% ($2,434).</p>
+        <div class="g__src">Google Ads search terms report, 12 months. This is the sample behind the estimate in the spend-at-risk card above.</div>
+      </div>
+
+      <div class="g g--4 g--risk">
+        <div class="g__kicker">Industrial Tube NZ’s Google Analytics · 164,015 page views</div>
+        <div class="g__title">29% of the page views came from the Ag Steel and Australian sites</div>
+        <div class="split split--tall" aria-hidden="true"><span style="width:42.8%;background:var(--steel)"></span><span style="width:24.5%;background:#9FB0BF"></span><span style="width:19%;background:var(--red)"></span><span style="width:9.6%;background:#D9622B"></span><span style="width:4.1%;background:#B9B6B0"></span></div>
+        <ul class="key key--grid">
+          <li><i style="background:var(--steel)"></i><b>43%</b> shop.industrialtube.co.nz · 70,127</li>
+          <li><i style="background:#9FB0BF"></i><b>24%</b> www.industrialtube.co.nz · 40,123</li>
+          <li><i style="background:var(--red)"></i><b>19%</b> agsteel.co.nz · 31,108</li>
+          <li><i style="background:#D9622B"></i><b>10%</b> industrialtube.com.au · 15,703</li>
+          <li><i style="background:#B9B6B0"></i><b>4%</b> Development copy of the shop and other · 6,954</li>
+        </ul>
+        <div class="callout"><span class="callout__n num">2nd</span><span>most-viewed page in Industrial Tube NZ’s Google Analytics: Ag Steel’s vineyard posts page (12,839 views).</span></div>
+        <div class="g__src">Google Analytics, Industrial Tube - GA4 property, page views by site, 26 Nov 2025 to 25 Nov 2026</div>
+      </div>
+
+      <div class="g g--2">
+        <div class="g__kicker">Merchant Centre</div>
+        <div class="g__big num">53</div>
+        <div class="g__label">products approved, none limited or disapproved</div>
+        <p class="g__note">All are cut lengths from the online shop (1.0 m and 1.8 m). The feed last updated on 27 July 2026; the two prices we checked match the shop.</p>
+        <div class="g__src">Google Merchant Centre, Industrial Tube Manufacturing account, checked 26 Nov 2026</div>
+      </div>
+
+      <div class="g g--2">
+        <div class="g__kicker">Shop purchases after an ad click · 12 months</div>
+        <div class="g__big num">$4,822</div>
+        <div class="g__label">from 42 purchases recorded by Google Ads</div>
+        <div class="g__kicker" style="margin-top:4px">Purchase value by campaign</div>
+        <ul class="hb"><li><span class="hb__l">Performance Max</span><span class="hb__t"><span style="width:100%;background:var(--steel)"></span></span><span class="hb__v num">$3,213</span></li><li><span class="hb__l">Search</span><span class="hb__t"><span style="width:27.9%;background:var(--steel)"></span></span><span class="hb__v num">$898</span></li><li><span class="hb__l">Shopping</span><span class="hb__t"><span style="width:22.1%;background:var(--steel)"></span></span><span class="hb__v num">$711</span></li></ul>
+        <p class="g__note">Whether this is a good return depends on margin, and on trade customers whose first order is through the shop. <span class="pending">Pending: order values</span></p>
+        <div class="g__src">Google Ads, value as sent by the shop. Includes two test orders worth $2.32.</div>
+      </div>
+
+      <div class="g g--2 g--opp">
+        <div class="g__kicker">Organic search · 12 months</div>
+        <div class="g__big num" style="color:var(--strong)">3.1k</div>
+        <div class="g__label">clicks to www.industrialtube.co.nz at no media cost</div>
+        <div class="g__kicker" style="margin-top:4px">Top five pages by clicks</div>
+        <ul class="hb"><li><span class="hb__l">Home page</span><span class="hb__t"><span style="width:100%;background:#B9B6B0"></span></span><span class="hb__v num">678</span></li><li><span class="hb__l">Automotive exhaust tubing</span><span class="hb__t"><span style="width:28%;background:var(--good)"></span></span><span class="hb__v num">190</span></li><li><span class="hb__l">Roll cage tube</span><span class="hb__t"><span style="width:23.6%;background:var(--good)"></span></span><span class="hb__v num">160</span></li><li><span class="hb__l">Hygienic tube</span><span class="hb__t"><span style="width:20.4%;background:var(--good)"></span></span><span class="hb__v num">138</span></li><li><span class="hb__l">Our team</span><span class="hb__t"><span style="width:19.6%;background:#B9B6B0"></span></span><span class="hb__v num">133</span></li></ul>
+        <div class="g__src">Google Search Console, www.industrialtube.co.nz property (rounded by Search Console). We couldn’t access a property for the shop.</div>
+      </div>
+
+      <div class="g g--2 g--opp">
+        <div class="g__kicker">Email · Mailchimp</div>
+        <div class="g__big num" style="color:var(--strong)">350</div>
+        <div class="g__label">trade customers on the newsletter list</div>
+        <div class="g__kicker" style="margin-top:4px">Click rate by newsletter</div>
+        <ul class="hb"><li><span class="hb__l">Jul · price lists</span><span class="hb__t"><span style="width:100%;background:var(--good)"></span></span><span class="hb__v num">20.9%</span></li><li><span class="hb__l">Dec · 40 years</span><span class="hb__t"><span style="width:36.8%;background:var(--good)"></span></span><span class="hb__v num">7.7%</span></li><li><span class="hb__l">Mar · newsletter</span><span class="hb__t"><span style="width:4.3%;background:var(--good)"></span></span><span class="hb__v num">0.9%</span></li><li><span class="hb__l">Jun · price rise</span><span class="hb__t"><span style="width:0%;background:var(--good)"></span></span><span class="hb__v num">0%</span></li><li><span class="hb__l">Nov · shutdown</span><span class="hb__t"><span style="width:0%;background:var(--good)"></span></span><span class="hb__v num">0%</span></li></ul>
+        <div class="g__src">Mailchimp, tag ‘ITM - Dec 25’ and sends to it, Dec 2025 to Nov 2026. Shop buyers aren’t on this list.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- WHAT WAS AUDITED -->
+<section class="section section--white" id="audited">
+  <div class="wrap">
+    <div class="eyebrow">Scope</div>
+    <h2>What was audited</h2>
+    <p class="lede">Each area we reviewed, what it covered, and its health today.</p>
+    <div class="scorecard" role="table" aria-label="Audit areas and health">
+      <div class="sc-row sc-head" role="row"><div role="columnheader">Area</div><div role="columnheader">What was audited</div><div role="columnheader">Health</div></div>
+      <div class="sc-row" role="row"><div class="sc-task" role="cell">Google Ads review</div><div class="sc-what" role="cell">Campaigns, budgets, bidding, settings, and the searches that triggered the ads</div><div role="cell"><div class="gauge" data-level="2"><div class="gauge__bar"><span></span><span></span><span></span><span></span><span></span></div><div class="gauge__label">Poor</div></div></div></div>
+      <div class="sc-row" role="row"><div class="sc-task" role="cell">Coverage check against target industries and regions</div><div class="sc-what" role="cell">Keywords, search themes, and locations against your products and regions</div><div role="cell"><div class="gauge" data-level="3"><div class="gauge__bar"><span></span><span></span><span></span><span></span><span></span></div><div class="gauge__label">Fair</div></div></div></div>
+      <div class="sc-row" role="row"><div class="sc-task" role="cell">Conversion tracking</div><div class="sc-what" role="cell">What Google Ads, Google Analytics, and the Google tag count, and the tags on the Industrial Tube NZ sites</div><div role="cell"><div class="gauge" data-level="2"><div class="gauge__bar"><span></span><span></span><span></span><span></span><span></span></div><div class="gauge__label">Poor</div></div></div></div>
+      <div class="sc-row" role="row"><div class="sc-task" role="cell">Call tracking options</div><div class="sc-what" role="cell">How phone calls from ads and the website are counted</div><div role="cell"><div class="gauge" data-level="1"><div class="gauge__bar"><span></span><span></span><span></span><span></span><span></span></div><div class="gauge__label">Critical</div></div></div></div>
+      <div class="sc-row" role="row"><div class="sc-task" role="cell">Merchant Centre and Search Console</div><div class="sc-what" role="cell">Product feed, Shopping, organic search performance, and indexing</div><div role="cell"><div class="gauge" data-level="3"><div class="gauge__bar"><span></span><span></span><span></span><span></span><span></span></div><div class="gauge__label">Fair</div></div></div></div>
+      <div class="sc-row" role="row"><div class="sc-task" role="cell">Enquiry form and lead handling</div><div class="sc-what" role="cell">The contact form, phone links, and where enquiries go</div><div role="cell"><div class="gauge" data-level="2"><div class="gauge__bar"><span></span><span></span><span></span><span></span><span></span></div><div class="gauge__label">Poor · test enquiry pending</div></div></div></div>
+      <div class="sc-row" role="row"><div class="sc-task" role="cell">Audience and segment setup</div><div class="sc-what" role="cell">Advertising audiences, customer lists, and the audiences Performance Max uses</div><div role="cell"><div class="gauge" data-level="2"><div class="gauge__bar"><span></span><span></span><span></span><span></span><span></span></div><div class="gauge__label">Poor</div></div></div></div>
+      <div class="sc-row" role="row"><div class="sc-task" role="cell">Mailchimp</div><div class="sc-what" role="cell">List, tags, sign-up sources, automations, and sends in the last 12 months</div><div role="cell"><div class="gauge" data-level="3"><div class="gauge__bar"><span></span><span></span><span></span><span></span><span></span></div><div class="gauge__label">Fair</div></div></div></div>
+      <div class="sc-row" role="row"><div class="sc-task" role="cell">Current execution against optimal strategy</div><div class="sc-what" role="cell">Whether the account structure fits how trade and shop buyers buy</div><div role="cell"><div class="gauge" data-level="2"><div class="gauge__bar"><span></span><span></span><span></span><span></span><span></span></div><div class="gauge__label">Poor</div></div></div></div>
+    </div>
+    <div class="legend" aria-hidden="true"><span><i style="background:var(--crit)"></i>Critical</span><span><i style="background:var(--poor)"></i>Poor</span><span><i style="background:var(--fair)"></i>Fair</span><span><i style="background:var(--good)"></i>Good</span><span><i style="background:var(--strong)"></i>Strong</span></div>
+  </div>
+</section>
+
+<!-- FINDINGS -->
+<section class="section" id="findings">
+  <div class="wrap">
+    <div class="eyebrow">Findings</div>
+    <h2>Audit findings</h2>
+    <p class="lede">Six findings, listed in order of urgency. Each shows the finding, its impact, and the fixes that address it in the prioritised fix list below.</p>
+    <div class="toolbar"><span class="toolbar__hint">Select a finding to open it, or open them all.</span><button class="btn" type="button" id="toggle-all">Expand all</button></div>
+    <div class="findings">
+
+      <details class="finding" data-p="high" open>
+        <summary><span class="tag tag--high">High</span><span><span class="ftitle">1. Trade enquiries and phone calls are not counted</span><span class="fsum">Google Ads counts shop purchases only; nothing records the contact form or calls</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="fbody"><dl>
+          <dt>Finding</dt><dd>Of the 15 conversion actions in the account, one records anything that counts towards the account’s goals: ‘Google for WooCommerce purchase action’, which recorded 42 shop purchases. ‘Contact Us’ depends on Universal Analytics, which Google switched off in 2024. ‘contact_form_enquiry’ and ‘mill_schedule_download’ import events from Google Analytics, which never records them. The contact form on /contact/ isn’t counted anywhere. Three of the four phone links on the contact page are written incorrectly (‘+0800…’, and an extra 0 after +64), so some phones may not dial them, and the Hamilton number is also Ag Steel’s. Google recorded 308 ‘clicks to call’, taps on a phone number that Google showed; they are not counted as conversions.</dd>
+          <dt>Impact</dt><dd>The Search campaign is set to find as many conversions as possible, and the only conversion it can learn from is a shop purchase: 10 in 12 months. A trade buyer who sends the contact form or phones counts for nothing, so Google can’t steer the trade ads towards them.</dd>
+          <dt>Fixes</dt><dd>1, 2, 3, 6, and 7</dd>
+        </dl></div>
+      </details>
+
+      <details class="finding" data-p="high">
+        <summary><span class="tag tag--high">High</span><span><span class="ftitle">2. A quarter of the spend ran outside Google Search, with no conversions</span><span class="fsum">$4,958 on other websites, apps, YouTube, Maps, and Gmail</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="fbody"><dl>
+          <dt>Finding</dt><dd>The Search campaign has ‘Display Network’ switched on, so it also shows ads on other websites and apps. Those ads took 6,419 of its 10,674 clicks (60%) and $2,607 of its $8,266 spend (32%). The UltraTube campaign, paused since July, spent $308 the same way. Performance Max spent 75% of its $8,274 on Google Search, where all 19 of its conversions came from. The other $2,043 went on YouTube ($996), other websites and apps ($956), and Maps, Discover, and Gmail ($91).</dd>
+          <dt>Impact</dt><dd>None of the $4,958 recorded a conversion. Clicks from ads on other websites are cheap, so they also make the Search campaign’s click-through rate and cost per click look different from what searchers do.</dd>
+          <dt>Fixes</dt><dd>4 now; 10 once 1 and 2 are done</dd>
+        </dl></div>
+      </details>
+
+      <details class="finding" data-p="high">
+        <summary><span class="tag tag--high">High</span><span><span class="ftitle">3. Some search spend reaches people looking for another business</span><span class="fsum">23% of the spend on the most-clicked searches went on other businesses’ names</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="fbody">
+          <dl>
+            <dt>Finding</dt><dd>Google reports the searches behind $7,558, about half of the search spend. Of the $3,653 spent on the 500 most-clicked searches, $579 went on searches for Steel &amp; Tube (‘steel and tube price list nz’, ‘steel and tube christchurch’), $86 on Mitre 10 and Bunnings, and more on Firsteel, The Metal Company, and Vulcan. The keywords are mostly broad match: ‘metal pipe’ took $1,408 (27% of keyword spend, 2 conversions), ‘mild steel’ $577, ‘steel tube’ $270, and ‘stainless’ $196. One keyword, ‘steel and tube stainless’, targets a competitor by name. Searches for Industrial Tube by name took 26% of the sample, mostly through Performance Max; your site already gets organic clicks for these searches. Automatic recommendations have been applied automatically, without manual approval, since August 2025, including 116 keyword removals.</dd>
+            <dt>Impact</dt><dd>A search for ‘steel and tube price list’ comes from someone looking for a competitor’s prices. Broad one- and two-word keywords let Google match the ads to these searches.</dd>
+            <dt>Fixes</dt><dd>5, 8, and 10</dd>
+          </dl>
+          <figure class="chart">
+            <h3>Two-thirds of this spend reached people searching for Industrial Tube or the products you sell</h3>
+            <p class="note">Share of $3,653 spent on the 500 most-clicked searches, 26 Nov 2025 to 25 Nov 2026</p>
+            <svg viewBox="0 0 760 240" role="img" aria-label="Two-thirds of this spend reached people searching for Industrial Tube or the products you sell: 40% products and 26% by name; 23% other businesses, 9% buying steel, and 1.5% off-target">
+              <g font-size="13" fill="#2A2A28">
+                <text x="288" y="24" text-anchor="end" font-weight="700" fill="#111110">Tube, pipe, and steel products</text>
+                <rect x="300" y="8" width="300" height="24" rx="2" fill="#D4001A"><title>$1,474 (40%)</title></rect>
+                <text x="608" y="25" font-weight="700" fill="#111110">40%  $1,474</text>
+                <text x="288" y="68" text-anchor="end" font-weight="700" fill="#111110">Industrial Tube by name</text>
+                <rect x="300" y="52" width="195" height="24" rx="2" fill="#D4001A"><title>$960 (26%)</title></rect>
+                <text x="503" y="69" font-weight="700" fill="#111110">26%  $960</text>
+                <text x="288" y="112" text-anchor="end">Other businesses by name</text>
+                <rect x="300" y="96" width="168" height="24" rx="2" fill="#B9B6B0"><title>$828 (23%)</title></rect>
+                <text x="476" y="113" font-weight="700" fill="#111110">23%  $828</text>
+                <text x="288" y="156" text-anchor="end">Buying steel, no product named</text>
+                <rect x="300" y="140" width="69" height="24" rx="2" fill="#B9B6B0"><title>$337 (9%)</title></rect>
+                <text x="377" y="157" font-weight="700" fill="#111110">9%  $337</text>
+                <text x="288" y="200" text-anchor="end">Off-target</text>
+                <rect x="300" y="184" width="11" height="24" rx="2" fill="#B9B6B0"><title>$54 (1.5%)</title></rect>
+                <text x="319" y="201" font-weight="700" fill="#111110">1.5%  $54</text>
+              </g>
+            </svg>
+            <p class="src">Google Ads search terms report, ITM - NZ account. Off-target: aluminium, steel bar, pipe fittings, and welding.</p>
+          </figure>
+        </div>
+      </details>
+
+      <details class="finding" data-p="medium">
+        <summary><span class="tag tag--medium">Medium</span><span><span class="ftitle">4. Industrial Tube NZ’s tracking also runs on the Ag Steel and Australian sites</span><span class="fsum">29% of Industrial Tube NZ’s Google Analytics page views come from other brands’ sites</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="fbody"><dl>
+          <dt>Finding</dt><dd>Industrial Tube NZ’s Google tag sends data to two places: its Google Analytics property and the ITM - NZ Google Ads account. The tag also loads on agsteel.co.nz and industrialtube.com.au. In 12 months, those two sites made up 46,811 of the property’s 164,015 page views (29%). Its ‘All Users’ advertising audience (about 28,000 people on Google Search) and the Google Ads ‘All visitors’ audience (about 5,200) include visitors to both sites, and Performance Max’s Brand and Shop asset groups use your site-visitor data as audience signals. A development copy of the shop also sends to the live accounts: 1,580 page views, and the 2 test orders counted as purchases.</dd>
+          <dt>Impact</dt><dd>Every user, page, and traffic figure in Industrial Tube NZ’s Google Analytics mixes three brands, and Performance Max is guided by audiences that include Ag Steel and Australian visitors.</dd>
+          <dt>Fixes</dt><dd>9. This is the same website change as fix 1 in the Industrial Tube Australia report and fix 8 in the Ag Steel report.</dd>
+        </dl></div>
+      </details>
+
+      <details class="finding" data-p="medium">
+        <summary><span class="tag tag--medium">Medium</span><span><span class="ftitle">5. The shop is tracked in Google Ads but not in Google Analytics</span><span class="fsum">Product feed approved but not updated since July; Shopping bids for clicks</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="fbody"><dl>
+          <dt>Finding</dt><dd>Google Ads records shop purchases with their value through the Google for WooCommerce plugin: 42 purchases worth $4,822 (Performance Max 19, Shopping 13, and Search 10). Google Analytics records no purchases and no revenue. Merchant Centre holds 53 approved products, all 1.0 m and 1.8 m cut lengths; the shop lists 54. The feed last updated on 27 July 2026; the two prices we checked match the shop. The trade range isn’t in the feed. The Shopping campaign is set to get as many clicks as possible: $3,480, 13 purchases worth $711.</dd>
+          <dt>Impact</dt><dd>The feed is accurate today, but the next price change won’t reach Google until it updates. The Shopping campaign isn’t told which clicks lead to purchases. Without purchases in Google Analytics, the shop can’t be compared across traffic sources, including organic search and email.</dd>
+          <dt>Fixes</dt><dd>11, 12, and 13</dd>
+        </dl></div>
+      </details>
+
+      <details class="finding" data-p="low">
+        <summary><span class="tag tag--low">Low</span><span><span class="ftitle">6. Organic search and email reach fewer buyers than they could</span><span class="fsum">Some product pages rank on page 2; shop buyers aren’t emailed</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="fbody"><dl>
+          <dt>Finding</dt><dd>Organic search brings about 260 clicks a month to www.industrialtube.co.nz, many to product pages such as automotive exhaust tubing and roll cage tube. The hygienic tube page averages position 17 and fencing systems 23, both below the first page. We couldn’t see organic search for the shop. In Mailchimp, the newsletter goes to 350 trade customers (tag ‘ITM - Dec 25’). Six newsletters went out in 12 months, mostly price lists, a price rise, delivery dates, and the Christmas shutdown; the July price-list email drew 21% clicks. The 341 contacts who came into Mailchimp from the shop aren’t on the newsletter list. The abandoned-cart email has been a draft since September 2023, and the shop’s footer sign-up has added 8 contacts.</dd>
+          <dt>Impact</dt><dd>Two channels you already own, at no media cost, reach fewer trade and shop buyers than they could.</dd>
+          <dt>Fixes</dt><dd>14 and 15</dd>
+        </dl></div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- FIX LIST -->
+<section class="section section--white" id="fixes">
+  <div class="wrap">
+    <div class="eyebrow">Fixes</div>
+    <h2>Prioritised fix list</h2>
+    <p class="lede">Fixes 1 to 3, 6, and 7 come first: they make the results accurate. Fixes 4 and 5 cut the spend least likely to produce enquiries or orders straight away. Once the data is correct, it will show how far to take fixes 8 to 15, and then the effect of each fix can be measured.</p>
+    <div class="lanes">
+      <div class="lane">
+        <div class="lane__head"><h3>Now</h3><span>7 fixes</span></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">1</span><span class="fix__t">Count form enquiries and phone-number taps on the website</span></div><p class="fix__why">Gives Google Ads and Google Analytics the trade enquiries.</p><div class="fix__meta"><span class="chip">Medium</span><span class="chip">Via Media</span><span class="chip">Finding 1</span></div></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">2</span><span class="fix__t">Remove dead and empty conversion actions from the account goals</span></div><p class="fix__why">Leaves only actions that record real purchases and enquiries.</p><div class="fix__meta"><span class="chip">Small</span><span class="chip">Via Media</span><span class="chip">Finding 1</span></div></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">3</span><span class="fix__t">Correct the phone links on the contact page</span></div><p class="fix__why">Lets every phone dial the 0800, Hamilton, and Christchurch numbers.</p><div class="fix__meta"><span class="chip">Small</span><span class="chip">Your web developer</span><span class="chip">Finding 1</span></div></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">4</span><span class="fix__t">Switch off ads on other websites and apps in the Search campaigns</span></div><p class="fix__why">Keeps the Search budget on people who are searching.</p><div class="fix__meta"><span class="chip">Small</span><span class="chip">Via Media</span><span class="chip">Finding 2</span></div></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">5</span><span class="fix__t">Turn off automatic recommendations</span></div><p class="fix__why">Stops Google changing keywords and bidding without approval.</p><div class="fix__meta"><span class="chip">Small</span><span class="chip">Via Media</span><span class="chip">Finding 3</span></div></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">6</span><span class="fix__t">Send a test enquiry together and confirm it is counted once</span></div><p class="fix__why">Proves the counting works.</p><div class="fix__meta"><span class="chip">Small</span><span class="chip">Industrial Tube NZ and Via Media</span><span class="chip">Finding 1</span></div></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">7</span><span class="fix__t">Record how each enquiry found Industrial Tube NZ</span></div><p class="fix__why">Shows what the ads, organic search, email, and other channels each produce.</p><div class="fix__meta"><span class="chip">Small</span><span class="chip">Industrial Tube NZ</span><span class="chip">Finding 1</span></div></div>
+      </div>
+      <div class="lane">
+        <div class="lane__head"><h3>Next</h3><span>5 fixes</span></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">8</span><span class="fix__t">Narrow the broad keywords (‘metal pipe’, ‘mild steel’, ‘steel tube’, ‘stainless’) and exclude other businesses’ names</span></div><p class="fix__why">Focuses the search spend on the products you sell.</p><div class="fix__meta"><span class="chip">Medium</span><span class="chip">Via Media</span><span class="chip">Finding 3</span></div></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">9</span><span class="fix__t">Remove Industrial Tube NZ’s Google tag from the Ag Steel and Australian sites, and keep the development copy out of the live accounts</span></div><p class="fix__why">Keeps Industrial Tube NZ’s data and audiences to its own sites and real orders.</p><div class="fix__meta"><span class="chip">Small</span><span class="chip">Your web developer</span><span class="chip">Finding 4</span></div></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">10</span><span class="fix__t">Exclude Industrial Tube’s own name from Performance Max, and re-point bidding at enquiries and purchase value once 4 weeks of corrected data exist</span></div><p class="fix__why">Moves Performance Max spend towards new buyers and away from ads outside Search.</p><div class="fix__meta"><span class="chip">Medium</span><span class="chip">Via Media</span><span class="chip">Findings 2 and 3</span></div></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">11</span><span class="fix__t">Record shop purchases in Google Analytics</span></div><p class="fix__why">Shows shop sales from every source, not only ads.</p><div class="fix__meta"><span class="chip">Small</span><span class="chip">Via Media</span><span class="chip">Finding 5</span></div></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">12</span><span class="fix__t">Set the Shopping campaign to bid on purchase value</span></div><p class="fix__why">Tells Google which Shopping clicks lead to sales.</p><div class="fix__meta"><span class="chip">Small</span><span class="chip">Via Media</span><span class="chip">Finding 5</span></div></div>
+      </div>
+      <div class="lane">
+        <div class="lane__head"><h3>Later</h3><span>3 fixes</span></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">13</span><span class="fix__t">Get the product feed updating again, and consider adding the trade range</span></div><p class="fix__why">Keeps prices current in Google and widens what Shopping can show.</p><div class="fix__meta"><span class="chip">Small</span><span class="chip">Your web developer</span><span class="chip">Finding 5</span></div></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">14</span><span class="fix__t">Add shop buyers to the email list, and switch on abandoned-cart and welcome emails</span></div><p class="fix__why">Uses a list Industrial Tube NZ already owns to bring buyers back.</p><div class="fix__meta"><span class="chip">Small</span><span class="chip">Industrial Tube NZ</span><span class="chip">Finding 6</span></div></div>
+        <div class="fix"><div class="fix__top"><span class="fix__n">15</span><span class="fix__t">Improve the product pages that rank below the first page, starting with hygienic tube and fencing</span></div><p class="fix__why">Lifts these searches to the first page at no media cost.</p><div class="fix__meta"><span class="chip">Medium</span><span class="chip">Industrial Tube NZ or Via Media</span><span class="chip">Finding 6</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRACKER -->
+<section class="section" id="tracker">
+  <div class="wrap">
+    <div class="eyebrow">Reporting</div>
+    <h2>Your performance tracker</h2>
+    <p class="lede">You keep performance trackers for Industrial Tube Australia and Ag Steel, built from the same template. We’ve assumed you’ll use it for Industrial Tube NZ too, and checked which of its rows Industrial Tube NZ’s setup can fill today. The tracker uses platform figures to judge performance on enquiries and orders, and those figures can’t support that judgement until the following are fixed.</p>
+    <div class="tablewrap">
+      <table class="ttable">
+        <thead><tr><th scope="col">Tracker rows</th><th scope="col">Status</th><th scope="col">Why</th><th scope="col">Fix</th></tr></thead>
+        <tbody>
+          <tr><td>Google Search spend, impressions, clicks, click-through rate, cost per click</td><td><span class="pill pill--part">Partly reliable</span></td><td>Spend is taken directly from Google Ads. 60% of the Search campaign’s clicks came from ads on other websites and apps, so its click-through rate and cost per click mix two kinds of ads.</td><td>4</td></tr>
+          <tr><td>‘PMax Shopping’ spend, click-through rate, cost per click</td><td><span class="pill pill--part">Wrong label</span></td><td>Industrial Tube NZ runs a Shopping campaign ($3,480) and a separate Performance Max campaign ($8,274). One row would mix them.</td><td>Relabel as two rows: Shopping and Performance Max</td></tr>
+          <tr><td>Brand and non-brand search impression share</td><td><span class="pill pill--no">Not measurable</span></td><td>Your tracker’s KPI Framework defines brand impression share as the share of searches for your own name where your ad showed. Here, searches for your name share an ad group (‘Brand + Competitors’) with competitor and product keywords, so Google Ads can’t report them separately.</td><td>8</td></tr>
+          <tr><td>Search conversions, cost per conversion, click-to-conversion</td><td><span class="pill pill--no">Not reliable</span></td><td>The only conversion is a shop purchase: 10 from the Search campaign in 12 months. Trade enquiries aren’t counted.</td><td>1 and 2</td></tr>
+          <tr><td>Shopping purchases, conversion value, cost per purchase, return on ad spend</td><td><span class="pill pill--part">Partly available</span></td><td>Google Ads records purchases after a click on a Shopping ad: 13, worth $711, in 12 months. The account also counts 2 test orders. Whether the values include GST and shipping is to be confirmed. <span class="pending">Pending</span></td><td>9 and 12</td></tr>
+          <tr><td>Total platform leads, blended cost per platform lead</td><td><span class="pill pill--no">Not measurable</span></td><td>No lead is counted in Google Ads.</td><td>1</td></tr>
+          <tr><td>Website users, engagement time, pages per session, scroll rate</td><td><span class="pill pill--no">Not reliable</span></td><td>29% of the page views come from agsteel.co.nz and industrialtube.com.au.</td><td>9</td></tr>
+          <tr><td>Enquiry / form submissions, enquiry rate</td><td><span class="pill pill--no">Not measurable</span></td><td>Google Analytics records no form event.</td><td>1</td></tr>
+          <tr><td>Organic search rows</td><td><span class="pill pill--part">Partly available</span></td><td>The Search Console property we can access covers www.industrialtube.co.nz only; the shop isn’t visible.</td><td>Confirm which Search Console property you use</td></tr>
+          <tr><td>Ecommerce rows (add to carts, online purchases, revenue, average order value)</td><td><span class="pill pill--no">Not measurable</span></td><td>Google Analytics records no purchases. Google Ads records only purchases made after an ad click.</td><td>11</td></tr>
+          <tr><td>Email audience size, growth, and open and click rates</td><td><span class="pill pill--part">Partly reliable</span></td><td>The newsletter list is the ‘ITM - Dec 25’ tag (350 contacts) in a list shared with the other TGF brands. Open rates are inflated by Apple’s privacy feature; click rate is the reliable figure.</td><td>Save the list as one segment; 14</td></tr>
+          <tr><td>CRM leads, orders, leads by source</td><td><span class="pill pill--wait">Not in tracker yet</span></td><td>How each enquiry found you isn’t recorded.</td><td>7</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 style="margin-top:34px">Monthly watch report</h3>
+    <p class="lede">Until the tracker can be filled reliably, we’ll report these measures each month. Each one moves into the tracker once its fix is in.</p>
+    <div class="tablewrap">
+      <table class="ttable">
+        <thead><tr><th scope="col">Measure</th><th scope="col">Source</th><th scope="col">Reliable from</th></tr></thead>
+        <tbody>
+          <tr><td>Ad spend by campaign, and the share outside Google Search</td><td>Google Ads</td><td>Now</td></tr>
+          <tr><td>Share of search spend on other businesses’ names</td><td>Google Ads search terms report</td><td>Now</td></tr>
+          <tr><td>Shop purchases and their value, by campaign</td><td>Google Ads</td><td>Now; test orders excluded after fix 9</td></tr>
+          <tr><td>Product feed: products approved and date of the last update</td><td>Merchant Centre</td><td>Now</td></tr>
+          <tr><td>Form enquiries and phone-number taps</td><td>Google Ads and Google Analytics</td><td>After fixes 1 and 6</td></tr>
+          <tr><td>Enquiries by source</td><td>Your records</td><td>After fix 7</td></tr>
+          <tr><td>Organic search clicks</td><td>Search Console</td><td>Now for the main site; the shop once we have access</td></tr>
+          <tr><td>Newsletter click rate</td><td>Mailchimp</td><td>Now</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGY -->
+<section class="section section--white" id="strategy">
+  <div class="wrap">
+    <div class="eyebrow">Strategy</div>
+    <h2>Making Google ads, organic search, and email work</h2>
+    <p class="lede">Based on the findings above and what the accounts record. No sales records or order values for Industrial Tube NZ were available, so no return on ad spend is calculated. <span class="pending">Pending: order values</span></p>
+    <div class="strat">
+      <div class="strat__row"><b>Where Google fits</b><span>Industrial Tube NZ sells two ways: tube and processing to trade customers, and cut lengths through the online shop. Google can reach both, but they need different measures: the shop by purchases and their value, which Google Ads already records; the trade by enquiries, which nothing records yet.</span></div>
+      <div class="strat__row"><b>Measuring Google</b><span>Judge the shop campaigns on purchase value against spend, once order values and margin are known. <span class="pending">Pending: order values</span> Judge the trade search ads on the enquiries they bring and what each one costs, once fixes 1, 6, and 7 are in place.</span></div>
+      <div class="strat__row"><b>Recommended budget</b><span>Keep spend at the current level, about $1,700 a month, while the tracking is being fixed. Switch off the Search campaign’s ads on other websites and apps (about $220 a month) and move that budget to searches for your products; the total stays the same, and more of it goes where purchases and enquiries come from. The level after that depends on order values and the first months of counted enquiries. <span class="pending">Pending: order values</span></span></div>
+      <div class="strat__row"><b>Role of each channel</b><span>Google Search reaches trade buyers searching for tube types and processing, such as precision, hygienic, and pre-galvanised tube, and swaging. Shopping and Performance Max currently bring buyers to the shop for cut lengths. Organic search already brings about 260 clicks a month, many to product pages; improving the pages that rank below the first page (fix 15) adds to that at no media cost. Email currently keeps 350 trade customers informed about prices and dates, and the July price-list email drew 21% clicks; adding shop buyers and the abandoned-cart email (fix 14) extends it to the shop.</span></div>
+      <div class="strat__row"><b>Required for execution</b><span>Edit access to the ITM - NZ Google Ads account, the Google Analytics property, and the Google tag (currently read-only); one task for your web developer (fix 9, the same change as in the Industrial Tube Australia and Ag Steel reports); and a way to note how each enquiry found you, such as a source column in your enquiries records (fix 7). The existing pages and product feed are enough to start.</span></div>
+      <div class="strat__row"><b>Success measures</b><span>Tracked monthly in the watch report above, each with a target set after the first month of corrected data: form and call enquiries, each counted once in Google Ads; enquiries by source; shop purchases and their value; the share of spend outside Google Search; and the share of search spend on other businesses’ names.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BASIS + GLOSSARY -->
+<section class="section" id="basis">
+  <div class="wrap">
+    <div class="eyebrow">Notes</div>
+    <h2>Basis of this audit</h2>
+    <div class="basis">This audit is based on read-only access to Google Ads (ITM - NZ), Google Analytics (Industrial Tube - GA4), the Google tag settings, Merchant Centre, Search Console (www.industrialtube.co.nz), and Mailchimp, and a review of the tags on www.industrialtube.co.nz and shop.industrialtube.co.nz, for the 12 months to 25 November 2026. We could not access a Search Console property for the shop or for the whole domain. No sales records or order values for Industrial Tube NZ were supplied. The audit reflects what those sources show. It does not include decisions, context, or data held outside them, so a finding may not match how a campaign was intended to run. Where a finding conflicts with what you know, tell us and we will correct it.</div>
+    <details class="gloss">
+      <summary>Plain-English glossary <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <dl>
+        <dt>Conversion</dt><dd>Whatever Google is told to count as a success. Here, a shop purchase.</dd>
+        <dt>Performance Max</dt><dd>A Google campaign that places ads across Search, Shopping, YouTube, Maps, and partner sites, and chooses where itself.</dd>
+        <dt>Ads on other websites and apps</dt><dd>Google’s Display Network: banner and image ads shown on sites and apps that carry Google ads. A Search campaign can show them too if ‘Display Network’ is switched on.</dd>
+        <dt>Shopping campaign</dt><dd>Ads that show a product’s picture and price, built from the product feed.</dd>
+        <dt>Product feed</dt><dd>The list of products, prices, and stock that the shop sends to Google Merchant Centre.</dd>
+        <dt>Google tag</dt><dd>The code on a website that sends visits and purchases to Google Analytics and Google Ads.</dd>
+        <dt>Advertising audience</dt><dd>A list of people who visited a site, which Google uses to show them ads again or to find similar people.</dd>
+        <dt>Broad keyword</dt><dd>A keyword Google may match to loosely related searches.</dd>
+        <dt>Impression share</dt><dd>How often an ad showed, out of the times it could have.</dd>
+        <dt>Organic search</dt><dd>The ordinary Google results below the ads, at no media cost.</dd>
+      </dl>
+    </details>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap"><span><b>Via Media</b> · Industrial Tube NZ Google Ads audit</span><span>Draft, December 2026</span></div>
+</footer>
+
+
+<script>
+  (function () {
+    var btn = document.getElementById('toggle-all');
+    var items = Array.prototype.slice.call(document.querySelectorAll('details.finding'));
+    function sync() {
+      var allOpen = items.every(function (d) { return d.open; });
+      btn.textContent = allOpen ? 'Collapse all' : 'Expand all';
+    }
+    btn.addEventListener('click', function () {
+      var open = !items.every(function (d) { return d.open; });
+      items.forEach(function (d) { d.open = open; });
+      sync();
+    });
+    items.forEach(function (d) { d.addEventListener('toggle', sync); });
+    window.addEventListener('beforeprint', function () { document.querySelectorAll('details').forEach(function (d) { d.open = true; }); });
+  })();
+</script>
+</body>
+</html>
